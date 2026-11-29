@@ -1,56 +1,56 @@
 {
   "month": "2026-11",
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "themes": [
     {
       "name": "Agentic AI in research",
-      "count": 163,
-      "description": "Focuses on AI agents performing complex research tasks autonomously, including data analysis, simulation, and exploration."
+      "count": 143,
+      "description": "Covers the use of autonomous AI agents to conduct research tasks, analyze data, and generate insights in a self-directed manner."
     },
     {
       "name": "AI coding assistants",
-      "count": 42,
-      "description": "Articles discussing AI tools that help developers write, review, and debug code."
+      "count": 69,
+      "description": "Focuses on AI tools that help developers write, review, and debug code, often integrating with existing development workflows."
     },
     {
       "name": "AI research tools",
-      "count": 41,
-      "description": "Highlights various AI-powered tools specifically designed to aid in the research process, from data collection to analysis."
+      "count": 61,
+      "description": "Encompasses a broad category of AI applications designed to aid researchers in various stages of their work, from literature review to data analysis."
     },
     {
       "name": "AI summarization",
-      "count": 26,
-      "description": "Covers AI applications for condensing large amounts of text, such as meeting transcripts, research papers, and earnings calls, into concise summaries."
-    },
-    {
-      "name": "AI chatbot research",
-      "count": 26,
-      "description": "Examines the use and impact of AI chatbots in various contexts, including user interaction, information seeking, and mental health support."
-    },
-    {
-      "name": "AI for design & research",
-      "count": 20,
-      "description": "Explores the intersection of AI in designing research methodologies, user interfaces, and creative assets."
-    },
-    {
-      "name": "AI workforce impact",
-      "count": 20,
-      "description": "Discusses how AI is affecting jobs, skill requirements, and the overall labor market."
-    },
-    {
-      "name": "Synthetic users",
-      "count": 18,
-      "description": "Focuses on the creation and use of AI-generated user representations for testing and research purposes."
+      "count": 38,
+      "description": "Includes articles about AI systems that condense large amounts of text, such as meeting transcripts, research papers, or articles, into concise summaries."
     },
     {
       "name": "AI usability testing",
-      "count": 15,
-      "description": "Covers the evaluation of AI systems and AI-assisted tools for their ease of use and effectiveness."
+      "count": 30,
+      "description": "Deals with the application of AI in evaluating the ease of use and user-friendliness of products and services."
     },
     {
-      "name": "AI customer insights",
-      "count": 15,
-      "description": "Details how AI is leveraged to gather, analyze, and interpret customer data to inform business decisions."
+      "name": "AI sentiment feedback",
+      "count": 30,
+      "description": "Covers AI's capability to analyze and interpret user sentiment, opinions, and feedback from various sources like reviews and social media."
+    },
+    {
+      "name": "AI research platform",
+      "count": 40,
+      "description": "Refers to integrated systems and platforms that leverage AI to facilitate and streamline scientific and user research processes."
+    },
+    {
+      "name": "AI research tools comparison",
+      "count": 37,
+      "description": "Focuses on articles that compare and evaluate the performance, features, and effectiveness of different AI tools used in research."
+    },
+    {
+      "name": "AI design research",
+      "count": 33,
+      "description": "Explores how AI is used to inform, enhance, and automate aspects of the design process, including UI/UX design."
+    },
+    {
+      "name": "AI product research",
+      "count": 33,
+      "description": "Concerns the use of AI for market analysis, competitive intelligence, and understanding product performance and user needs."
     }
   ],
   "note": "Themes identified by analyzing articles from curated sources, Google News, HackerNews, and DEV.to this month."
