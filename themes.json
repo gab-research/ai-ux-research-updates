@@ -3,54 +3,54 @@
   "updated": "2026-11-29",
   "themes": [
     {
-      "name": "Agentic AI in research",
-      "count": 143,
-      "description": "Covers the use of autonomous AI agents to conduct research tasks, analyze data, and generate insights in a self-directed manner."
+      "name": "AI coding assistants",
+      "count": 70,
+      "description": "Focuses on AI tools that assist developers and researchers in writing, debugging, and optimizing code."
     },
     {
-      "name": "AI coding assistants",
-      "count": 69,
-      "description": "Focuses on AI tools that help developers write, review, and debug code, often integrating with existing development workflows."
+      "name": "Agentic AI in research",
+      "count": 64,
+      "description": "Explores AI agents capable of independently performing research tasks, decision-making, and complex workflows."
     },
     {
       "name": "AI research tools",
-      "count": 61,
-      "description": "Encompasses a broad category of AI applications designed to aid researchers in various stages of their work, from literature review to data analysis."
+      "count": 49,
+      "description": "Covers a broad range of AI platforms and software designed to aid researchers in various stages of their work."
     },
     {
       "name": "AI summarization",
       "count": 38,
-      "description": "Includes articles about AI systems that condense large amounts of text, such as meeting transcripts, research papers, or articles, into concise summaries."
-    },
-    {
-      "name": "AI usability testing",
-      "count": 30,
-      "description": "Deals with the application of AI in evaluating the ease of use and user-friendliness of products and services."
-    },
-    {
-      "name": "AI sentiment feedback",
-      "count": 30,
-      "description": "Covers AI's capability to analyze and interpret user sentiment, opinions, and feedback from various sources like reviews and social media."
-    },
-    {
-      "name": "AI research platform",
-      "count": 40,
-      "description": "Refers to integrated systems and platforms that leverage AI to facilitate and streamline scientific and user research processes."
+      "description": "Articles detailing AI's ability to condense large amounts of text, like meeting transcripts or earnings calls, into concise summaries."
     },
     {
       "name": "AI research tools comparison",
-      "count": 37,
-      "description": "Focuses on articles that compare and evaluate the performance, features, and effectiveness of different AI tools used in research."
+      "count": 35,
+      "description": "Articles that compare and evaluate different AI tools for research purposes, often including benchmarks and reviews."
     },
     {
-      "name": "AI design research",
-      "count": 33,
-      "description": "Explores how AI is used to inform, enhance, and automate aspects of the design process, including UI/UX design."
+      "name": "AI usability testing",
+      "count": 18,
+      "description": "Focuses on AI applications used to automate or enhance the process of testing the usability of products and systems."
+    },
+    {
+      "name": "AI survey tools",
+      "count": 18,
+      "description": "Highlights AI-powered tools designed for creating, distributing, and analyzing surveys."
+    },
+    {
+      "name": "AI sentiment feedback",
+      "count": 18,
+      "description": "Covers AI's role in analyzing user feedback, reviews, and social media to gauge sentiment."
+    },
+    {
+      "name": "Synthetic users",
+      "count": 17,
+      "description": "Explores the use of AI-generated synthetic data or personas to simulate user behavior in research and testing."
     },
     {
       "name": "AI product research",
-      "count": 33,
-      "description": "Concerns the use of AI for market analysis, competitive intelligence, and understanding product performance and user needs."
+      "count": 14,
+      "description": "Articles focusing on how AI is used to conduct research related to product development, market analysis, and feature evaluation."
     }
   ],
   "note": "Themes identified by analyzing articles from curated sources, Google News, HackerNews, and DEV.to this month."
