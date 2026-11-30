@@ -4,53 +4,53 @@
   "themes": [
     {
       "name": "Agentic AI in research",
-      "count": 143,
-      "description": "Articles discussing AI agents performing research tasks, planning, and executing complex workflows autonomously."
+      "count": 114,
+      "description": "Covers AI agents performing research tasks autonomously or semi-autonomously, including data collection, analysis, and hypothesis generation."
     },
     {
       "name": "AI coding assistants",
-      "count": 88,
-      "description": "Focuses on AI tools that help developers write, review, debug, and optimize code."
-    },
-    {
-      "name": "AI research tools",
-      "count": 72,
-      "description": "Covers a broad range of AI-powered tools and platforms designed to aid researchers in various aspects of their work."
+      "count": 84,
+      "description": "Focuses on AI tools that help developers write, review, debug, and optimize code, including security and workflow integration."
     },
     {
       "name": "AI summarization",
+      "count": 48,
+      "description": "Articles discussing AI's ability to condense long texts, conversations, or data into concise summaries and insights."
+    },
+    {
+      "name": "AI research tools",
       "count": 47,
-      "description": "Articles related to AI's ability to condense large amounts of text, calls, or data into concise summaries."
-    },
-    {
-      "name": "AI design research",
-      "count": 41,
-      "description": "Discusses the application of AI in the design process, including UI/UX, prototyping, and design system development."
-    },
-    {
-      "name": "AI workforce impact",
-      "count": 39,
-      "description": "Examines how AI is affecting jobs, roles, recruitment, and the skills required in the workforce."
-    },
-    {
-      "name": "AI usability testing",
-      "count": 18,
-      "description": "Focuses on AI's role in automating, enhancing, or analyzing usability testing processes."
-    },
-    {
-      "name": "AI for product management",
-      "count": 18,
-      "description": "Articles detailing how AI is used to inform product strategy, user insights, and development cycles."
-    },
-    {
-      "name": "AI customer insights",
-      "count": 17,
-      "description": "Covers AI's role in gathering, analyzing, and leveraging customer feedback, behavior, and sentiment."
+      "description": "Encompasses a broad range of AI applications used to assist or automate research processes and analysis."
     },
     {
       "name": "Synthetic users",
-      "count": 16,
-      "description": "Discusses the creation and use of AI-generated user data or simulated users for testing and research."
+      "count": 45,
+      "description": "Explores the use of AI-generated personas or data to simulate user behavior for testing, analysis, or content creation."
+    },
+    {
+      "name": "AI research platforms",
+      "count": 42,
+      "description": "Details about integrated AI systems or platforms designed to facilitate various research activities, from data analysis to model development."
+    },
+    {
+      "name": "AI workforce impact",
+      "count": 41,
+      "description": "Examines how AI is affecting jobs, recruitment, skills, and overall workforce dynamics, including fears of job displacement."
+    },
+    {
+      "name": "AI testing automation",
+      "count": 38,
+      "description": "Covers AI's role in automating testing processes for software, products, and systems, including self-healing and intelligent test generation."
+    },
+    {
+      "name": "AI for design research",
+      "count": 30,
+      "description": "Focuses on AI applications used to inform, generate, or optimize design processes, including UI/UX and product design."
+    },
+    {
+      "name": "AI customer insights",
+      "count": 30,
+      "description": "Articles about using AI to analyze customer feedback, behavior, and preferences to derive actionable business insights."
     }
   ],
   "note": "Themes identified by analyzing articles from curated sources, Google News, HackerNews, and DEV.to this month."

@@ -1,8 +1,44 @@
 {
   "title": "AI for UX Research",
   "subtitle": "Daily updates on AI applications improving UX research efficiency",
-  "lastUpdated": "2026-11-30T07:46:15.017Z",
+  "lastUpdated": "2026-11-30T21:08:00.963Z",
   "updates": [
+    {
+      "date": "2026-11-30",
+      "title": "Shut up and drive",
+      "summary": "Our obsession with conversational AI in cars might be making driving less safe; here’s why. Continue reading on UX Collective »",
+      "content": "This article challenges the widespread adoption of conversational AI in vehicles, arguing that our drive to integrate voice interfaces may be inadvertently compromising driver safety. The core concern is that the cognitive load associated with interacting with these systems, even through voice, diverts crucial attention away from the primary task of driving. For UX researchers, this highlights the critical need to rigorously evaluate the true impact of AI on user attention and task performance, especially in high-stakes environments. Practically, it implies that we must move beyond simply implementing AI features to deeply understanding their behavioral consequences and designing for minimal distraction, prioritizing safety above all else.",
+      "category": "Conversational AI in research",
+      "source": {
+        "name": "UX Collective (Medium)",
+        "url": "https://uxdesign.cc/shut-up-and-drive-fa07c4318051?source=rss----138adf9c44c---4"
+      },
+      "analysis": "At Nubank, this article prompts a critical re-evaluation of how we integrate AI-powered conversational interfaces into our user flows, particularly those that might occur while users are engaged in other tasks. While we aim for seamless interactions in features like PIX transfers or loan applications, we must ensure these AI enhancements don't create unsafe multitasking scenarios. For instance, if a user is initiating a complex transaction while simultaneously managing a conversation with our AI assistant, are we inadvertently increasing their risk of error or distraction, akin to the car scenario?\n\nOur researchers should proactively incorporate attentional load assessments and real-world usability testing into their methodologies for any AI-driven features, especially those accessible via voice or during potentially distracting moments. This means going beyond task completion rates to measure cognitive load and assess potential spillover effects into other activities. For products like credit card activation or onboarding, where user engagement is paramount but potentially time-sensitive, we need to develop specific metrics to gauge whether our AI is truly assisting or becoming a subtle impediment, potentially leading to frustration or missed steps. This requires a shift towards designing for \"minimum necessary attention\" rather than purely for convenience, with a strong emphasis on error prevention and graceful degradation of functionality when attention is divided."
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Sobre ferramentas e as manhas, IA e teste de usabilidade, e o que indicadores revelam",
+      "summary": "Sobre ferramentas e as manhas, IA e teste de usabilidade, e o que indicadores revelam",
+      "content": "This article explores the intersection of Artificial Intelligence (AI) with usability testing, moving beyond just tools to delve into the \"tricks\" and insights AI can offer. It highlights how AI can automate certain aspects of research, like initial data analysis and pattern identification, thereby accelerating the discovery of user pain points and behavioral trends. For UX researchers at Nubank, this is crucial as it promises to make our iterative design process more efficient, allowing us to quickly surface actionable insights from qualitative and quantitative data, ultimately leading to better product development for offerings like PIX and loan applications.",
+      "category": "General AI in research",
+      "source": {
+        "name": "UX Collective Brasil",
+        "url": "https://brasil.uxdesign.cc/sobre-ferramentas-e-as-manhas-ia-e-teste-de-usabilidade-e-o-que-indicadores-revelam-a4dacb3fa48d?source=rss----6f71781500a4---4"
+      },
+      "analysis": "At Nubank, this article's principles can be integrated into our existing research workflow by leveraging AI for initial synthesis of user interview transcripts and usability test recordings. For instance, after a round of testing for our new credit card activation flow, AI tools could help identify recurring themes in user feedback, flagging common points of confusion or delight. This frees up researchers to focus on deeper qualitative analysis and strategic recommendation generation, rather than spending extensive time on manual coding and categorization. We can also explore AI-driven sentiment analysis on user reviews and in-app feedback related to our insurance products to quickly gauge user sentiment and identify areas for improvement.\n\nWhen applying these AI capabilities, researchers should treat AI-generated insights as a starting point, not a definitive conclusion. It's essential to validate AI findings with human expertise, especially when dealing with nuanced user experiences or sensitive topics like personal finance and loan applications. Researchers must maintain a critical eye, cross-referencing AI outputs with their own understanding of user needs and Nubank's strategic goals. For onboarding flows, AI could flag potential drop-off points, but the UX researcher would still be responsible for understanding the 'why' behind those drops and proposing solutions grounded in user empathy and behavioral economics."
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
+      "summary": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different picture when researchers changed the questions and used strategic prompts. The fin...",
+      "content": "This Microsoft Research study delves into the concept of AI 'unlearning,' questioning whether data deletion truly removes information from AI models or merely makes it inaccessible through standard testing.  Researchers discovered that by employing strategic prompt variations and slightly altered queries, they could often elicit previously 'forgotten' information, revealing a more complex unlearning process than initially assumed. For UX researchers, this is critical as it impacts trust and privacy, especially when dealing with sensitive user data in financial applications.  Understanding how AI might retain traces of information, even after attempted deletion, has profound implications for data governance, compliance, and ensuring users feel confident that their personal financial details, like those used in PIX transactions or loan applications, are truly private.",
+      "category": "Survey optimization",
+      "source": {
+        "name": "Microsoft Research",
+        "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/"
+      },
+      "analysis": "At Nubank, this research directly impacts our data privacy testing and user trust initiatives, particularly concerning sensitive customer information. When developing or updating AI-driven features for PIX, loan pre-approval, or onboarding flows, researchers should incorporate adversarial testing. This means actively trying to 'trick' the AI into revealing information it's supposed to have forgotten, mimicking the Microsoft study's approach with varied prompts and contextual shifts. For example, after a user's card has been activated and associated data supposedly purged, researchers could probe the system with subtly different phrasing about their activation experience to see if residual data can be accessed.\n\nThis approach should be integrated into our QA and ethical AI review processes, not just during initial development but also for ongoing model maintenance. Guardrails are essential: this is not about malicious intent but about robust validation. Limitations include the complexity and computational cost of such extensive testing, and the fact that AI models are constantly evolving. Therefore, we should prioritize stress testing for critical data points, such as those related to personal identification, financial history used in loan assessments, and insurance policy details, ensuring we meet stringent privacy regulations and maintain the high level of trust our customers place in Nubank."
+    },
     {
       "date": "2026-11-28",
       "title": "How I cut the code Claude writes by up to 16× and 97% per coded section",
