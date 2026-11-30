@@ -1,7 +1,7 @@
 {
   "title": "AI for UX Research",
   "subtitle": "Daily updates on AI applications improving UX research efficiency",
-  "lastUpdated": "2026-11-29T16:52:44.641Z",
+  "lastUpdated": "2026-11-30T07:46:15.017Z",
   "updates": [
     {
       "date": "2026-11-28",
@@ -590,30 +590,6 @@
         "url": "https://uxdesign.cc/when-colors-pass-but-palettes-fail-55b7210f8e4d?source=rss----138adf9c44c---4"
       },
       "analysis": "This concept directly impacts Nubank's commitment to inclusive design. When using AI tools for UI element generation or even initial design exploration for features like card activation or onboarding flows, researchers must actively audit the generated color palettes for overall accessibility, not just individual color contrast ratios.  Instead of accepting AI-generated palettes at face value, researchers should integrate a \"palette audit\" step post-generation, using tools to verify WCAG compliance across the entire proposed color scheme before it's handed off to designers or engineers. This ensures that while AI can accelerate ideation, Nubank's core values of accessibility are maintained throughout the product development lifecycle for all services, including insurance applications."
-    },
-    {
-      "date": "2026-10-30",
-      "title": "The Role of UX in Agentic Software Factories",
-      "summary": "AI-native software development lifecycles reduce UX to AI context. UX must discover user needs, shape what’s built, and evaluate it before and after launch.",
-      "content": "This Nielsen Norman Group article highlights a paradigm shift where AI increasingly drives software development, fundamentally altering the role of UX. Instead of a traditional design process, UX researchers are challenged to operate within an AI-centric context, translating human needs into directives that AI agents can understand and act upon.  This necessitates a proactive approach where UX is embedded from the earliest stages of discovery, defining the 'what' and 'why' of software, and continuing through iterative evaluation of AI-generated outputs to ensure they truly serve users.  The implication is that UX research must evolve to become more strategic and foundational, influencing the AI's understanding of user goals and validating its implementations.",
-      "category": "AI coding assistants",
-      "source": {
-        "name": "Nielsen Norman Group",
-        "url": "https://www.nngroup.com/articles/ux-agentic-software-factories/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication"
-      },
-      "analysis": "At Nubank, this concept of \"AI context\" for UX is highly relevant as we explore AI-powered features for our products like PIX payments, loan origination, and even card activation. Instead of solely focusing on UI elements, our researchers should prioritize understanding and articulating core user needs and desired outcomes for these flows.  For instance, when developing an AI-assisted loan application process, UX researchers would investigate user anxieties around documentation, clarity of terms, and approval timelines, then frame these as critical parameters for the AI to optimize against. This means our research upstream needs to be exceptionally clear about user problems and success metrics.\n\nTo apply this, researchers should adopt a \"prompt engineering\" mindset for AI, learning to effectively translate qualitative user insights into structured data or guidelines that AI can interpret. This could involve detailed persona development with AI-understandable traits, clearly defined user journey maps with AI-actionable touchpoints, or even creating synthetic user scenarios for AI training.  For example, in onboarding for new users, AI might handle initial document verification, but UX research must define the acceptable confidence thresholds and error-handling behaviors for the AI to ensure a seamless and trustworthy experience.  A key guardrail is to remember AI is a tool, not a replacement for empathy. We must continuously validate AI-generated solutions against real user feedback, especially for sensitive areas like insurance claims or dispute resolution, ensuring the AI's 'understanding' doesn't lead to dehumanizing experiences. The AI should augment, not alienate, our users."
-    },
-    {
-      "date": "2026-10-30",
-      "title": "Experience Design: Dropping the “User” from “User Experience”",
-      "summary": "AI is expanding UX beyond human users to agents acting on their behalf. Experience design names this broader field, which still centers on people’s goals.",
-      "content": "This Nielsen Norman Group article proposes a shift in terminology from \"User Experience\" to \"Experience Design\" to better encompass the evolving landscape of digital interactions.  The core idea is that AI agents are increasingly acting on behalf of human users, necessitating a broader definition of who or what we are designing experiences for. For UX researchers, this means acknowledging that our design considerations must extend beyond direct human interaction to include the behavior and effectiveness of AI-driven intermediaries. Practically, this calls for research methodologies that can evaluate not just human satisfaction but also the efficacy and ethical implications of AI systems in achieving user goals, impacting areas like automated customer service or personalized financial recommendations.",
-      "category": "AI research tools",
-      "source": {
-        "name": "Nielsen Norman Group",
-        "url": "https://www.nngroup.com/articles/ux-vs-experience-design/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication"
-      },
-      "analysis": "At Nubank, this evolution in Experience Design is highly relevant as we increasingly leverage AI across our product suite.  For instance, in our PIX payment flow or during card activation, AI-powered chatbots and recommendation engines are already acting on behalf of users. Our UX research workflow should integrate evaluation of these AI components. This means moving beyond traditional usability testing of human-facing interfaces to conducting 'agent experience' research. We should be asking: Is the AI efficiently facilitating a user's goal (e.g., sending a PIX quickly and securely)? Is it providing appropriate guidance during loan applications or insurance onboarding? Are its recommendations for credit limit increases or investment products aligned with user needs and truly beneficial?\n\nTo apply this, researchers should develop frameworks for assessing AI agent performance. This could involve analyzing interaction logs for error rates, measuring task completion times for AI-assisted processes, and conducting qualitative studies with users who have interacted with these agents. For example, we might interview customers after they've used our AI assistant for a dispute resolution on their credit card to understand if the AI effectively de-escalated the situation and guided them to a satisfactory outcome.  Guardrails are crucial: we must remember that the ultimate goal remains human well-being and trust.  Research should identify when AI's involvement might be detrimental or cause frustration, ensuring human oversight and escalation paths are always readily available, especially in sensitive areas like fraud detection or complex customer support scenarios where human empathy is paramount."
     }
   ]
 }
