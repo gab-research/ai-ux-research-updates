@@ -1,8 +1,20 @@
 {
   "title": "AI for UX Research",
   "subtitle": "Daily updates on AI applications improving UX research efficiency",
-  "lastUpdated": "2026-11-30T21:08:00.963Z",
+  "lastUpdated": "2026-12-01T15:40:09.322Z",
   "updates": [
+    {
+      "date": "2026-12-01",
+      "title": "When GenAIs color brew for color deficiency",
+      "summary": "In this writing, I show how Generative AI systems lean on the long standing ColorBrewer suggestion system as their primary mechanism for… Continue reading on UX Collective »",
+      "content": "This article explores how Generative AI (GenAI) is increasingly adopting the principles and methods of established tools like ColorBrewer for generating effective color palettes.  It highlights that while GenAI can rapidly produce numerous visual options, its effectiveness is deeply rooted in the established science of color perception and accessibility that systems like ColorBrewer embody. For UX researchers, understanding this connection is crucial for ensuring that AI-generated designs are not only aesthetically pleasing but also highly usable, particularly for users with color vision deficiencies, thus impacting accessibility and overall user satisfaction across digital banking platforms.",
+      "category": "AI content generation",
+      "source": {
+        "name": "UX Collective (Medium)",
+        "url": "https://uxdesign.cc/when-genais-color-brew-for-color-deficiency-726146d4dbb6?source=rss----138adf9c44c---4"
+      },
+      "analysis": "At Nubank, this insight can be integrated into our design exploration and validation phases. When leveraging GenAI tools to generate visual assets for new features or redesigns, such as creating color schemes for a PIX transaction confirmation screen or marketing materials for insurance products, researchers should actively prompt the AI to consider accessibility standards informed by ColorBrewer's principles. This means ensuring generated palettes adhere to contrast ratios and avoid problematic color combinations that hinder colorblind users, thereby enhancing the inclusivity of our onboarding flows or card activation screens.\n\nResearchers should therefore use this knowledge to critically evaluate AI-generated color suggestions, cross-referencing them with accessibility guidelines and potentially even using ColorBrewer itself to benchmark the AI's output. While GenAI offers speed, human oversight guided by established accessibility frameworks is paramount. Limitations include the potential for GenAI to 'hallucinate' or default to less accessible palettes if not explicitly guided, necessitating careful validation to ensure all Nubank products, from loan application interfaces to in-app support chat, are universally usable."
+    },
     {
       "date": "2026-11-30",
       "title": "Shut up and drive",
@@ -38,6 +50,18 @@
         "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/"
       },
       "analysis": "At Nubank, this research directly impacts our data privacy testing and user trust initiatives, particularly concerning sensitive customer information. When developing or updating AI-driven features for PIX, loan pre-approval, or onboarding flows, researchers should incorporate adversarial testing. This means actively trying to 'trick' the AI into revealing information it's supposed to have forgotten, mimicking the Microsoft study's approach with varied prompts and contextual shifts. For example, after a user's card has been activated and associated data supposedly purged, researchers could probe the system with subtly different phrasing about their activation experience to see if residual data can be accessed.\n\nThis approach should be integrated into our QA and ethical AI review processes, not just during initial development but also for ongoing model maintenance. Guardrails are essential: this is not about malicious intent but about robust validation. Limitations include the complexity and computational cost of such extensive testing, and the fact that AI models are constantly evolving. Therefore, we should prioritize stress testing for critical data points, such as those related to personal identification, financial history used in loan assessments, and insurance policy details, ensuring we meet stringent privacy regulations and maintain the high level of trust our customers place in Nubank."
+    },
+    {
+      "date": "2026-11-30",
+      "title": "We’ve designed away the disagreement",
+      "summary": "What happens when algorithms and AI assistants stop challenging the way we think? Continue reading on UX Collective »",
+      "content": "This UX Collective article explores the potential downsides of over-reliance on AI assistants and algorithms in the design process. It argues that when these tools are used primarily to reinforce existing ideas or smooth over complexities, they can stifle critical thinking and prevent designers from encountering valuable disagreements that lead to more robust solutions. For UX researchers, this means AI could inadvertently create echo chambers, hindering our ability to uncover true user needs and pain points that deviate from initial assumptions. Practically, this necessitates a conscious effort to use AI as a co-pilot, not an autopilot, ensuring it augments human intuition and critical evaluation rather than replacing it.",
+      "category": "AI research tools",
+      "source": {
+        "name": "UX Collective (Medium)",
+        "url": "https://uxdesign.cc/weve-designed-away-the-disagreement-df7602d58434?source=rss----138adf9c44c---4"
+      },
+      "analysis": "At Nubank, this article's core message resonates deeply with our data-informed yet human-centered approach.  When leveraging AI for tasks like persona generation, summarizing user feedback from PIX transaction reviews, or identifying patterns in loan application rejections, researchers must actively seek out AI-generated insights that challenge our hypotheses.  Instead of accepting the first output for card activation onboarding, for instance, we should prompt the AI to explore alternative user journeys or potential points of confusion it might not immediately highlight.  This means framing our AI prompts to encourage exploration and disagreement, rather than simple confirmation.\n\nTo apply this at Nubank, our research workflow should incorporate a \"disagreement check\" post-AI analysis. For example, after using AI to cluster user feedback on our insurance products, researchers should explicitly look for outlier clusters or dissenting opinions that the AI might have downplayed. We must train researchers to critically question AI outputs, especially when they align too perfectly with our initial assumptions.  Guardrails include ensuring that AI is never the sole source of truth, always cross-referencing its findings with qualitative methods and direct user interaction.  The risk is that we design away genuine friction points that users need addressed, ultimately leading to less effective products and services."
     },
     {
       "date": "2026-11-28",
@@ -614,18 +638,6 @@
         "url": "https://rss2json.com/to/y_EPAz--vfIGckYBH9pzeeFH"
       },
       "analysis": "At Nubank, this article's insights can be integrated into our research preparation and participant interaction phases. Researchers can leverage AI chatbots (like a hypothetical internal Nubank AI assistant) to practice conducting interviews for various flows, such as PIX transactions, loan applications, or card activation. This allows for mock questioning and response analysis, refining our approach before engaging with real customers and identifying potential biases or unclear question framing.  The emphasis on AI answer complexity is particularly relevant as we consider integrating AI-powered support or explanations within our app, such as for insurance policy details or onboarding steps. We must ensure any AI-generated content is easily digestible, avoids unnecessary jargon, and doesn't overburden users' cognitive resources, especially during critical moments in their banking journey."
-    },
-    {
-      "date": "2026-11-01",
-      "title": "When colors pass but palettes fail",
-      "summary": "The accessibility challenge of generative AI diverging color palettes. Continue reading on UX Collective »",
-      "content": "The article \"When colors pass but palettes fail\" highlights a critical emerging challenge in AI-assisted design: generative AI's tendency to create individual color \"passes\" that are accessible on their own, but fail when combined into a cohesive \"palette.\" This is a significant concern for UX researchers as it can lead to designs that appear functionally sound in isolation but create significant accessibility barriers when integrated into a larger user interface.  For Nubank, this means AI-generated design elements for products like PIX transactions or loan application forms could inadvertently create contrast issues, making essential information illegible for users with visual impairments.",
-      "category": "Automated usability checks",
-      "source": {
-        "name": "UX Collective (Medium)",
-        "url": "https://uxdesign.cc/when-colors-pass-but-palettes-fail-55b7210f8e4d?source=rss----138adf9c44c---4"
-      },
-      "analysis": "This concept directly impacts Nubank's commitment to inclusive design. When using AI tools for UI element generation or even initial design exploration for features like card activation or onboarding flows, researchers must actively audit the generated color palettes for overall accessibility, not just individual color contrast ratios.  Instead of accepting AI-generated palettes at face value, researchers should integrate a \"palette audit\" step post-generation, using tools to verify WCAG compliance across the entire proposed color scheme before it's handed off to designers or engineers. This ensures that while AI can accelerate ideation, Nubank's core values of accessibility are maintained throughout the product development lifecycle for all services, including insurance applications."
     }
   ]
 }

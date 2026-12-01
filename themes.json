@@ -1,56 +1,56 @@
 {
-  "month": "2026-11",
-  "updated": "2026-11-30",
+  "month": "2026-12",
+  "updated": "2026-12-01",
   "themes": [
     {
-      "name": "Agentic AI in research",
-      "count": 114,
-      "description": "Covers AI agents performing research tasks autonomously or semi-autonomously, including data collection, analysis, and hypothesis generation."
-    },
-    {
       "name": "AI coding assistants",
-      "count": 84,
-      "description": "Focuses on AI tools that help developers write, review, debug, and optimize code, including security and workflow integration."
+      "count": 12,
+      "description": "Articles discussing AI tools and techniques used to assist developers in writing, reviewing, and understanding code."
     },
     {
-      "name": "AI summarization",
-      "count": 48,
-      "description": "Articles discussing AI's ability to condense long texts, conversations, or data into concise summaries and insights."
+      "name": "Agentic AI in research",
+      "count": 7,
+      "description": "Content focused on AI agents that can perform research tasks autonomously, acting as independent researchers or assistants."
     },
     {
-      "name": "AI research tools",
-      "count": 47,
-      "description": "Encompasses a broad range of AI applications used to assist or automate research processes and analysis."
+      "name": "AI chatbot research",
+      "count": 4,
+      "description": "Articles exploring the use of AI chatbots for mental health support, research, or as evolving intelligent agents."
+    },
+    {
+      "name": "AI tool evaluation",
+      "count": 4,
+      "description": "Analysis and assessment of the effectiveness, limitations, and security of various AI tools and platforms."
+    },
+    {
+      "name": "AI for design & research",
+      "count": 4,
+      "description": "How AI is being applied to specific aspects of user experience design and research, such as app aesthetics and color palettes."
+    },
+    {
+      "name": "AI research tools broad",
+      "count": 3,
+      "description": "General discussion about AI tools and their applications across various research domains."
     },
     {
       "name": "Synthetic users",
-      "count": 45,
-      "description": "Explores the use of AI-generated personas or data to simulate user behavior for testing, analysis, or content creation."
-    },
-    {
-      "name": "AI research platforms",
-      "count": 42,
-      "description": "Details about integrated AI systems or platforms designed to facilitate various research activities, from data analysis to model development."
-    },
-    {
-      "name": "AI workforce impact",
-      "count": 41,
-      "description": "Examines how AI is affecting jobs, recruitment, skills, and overall workforce dynamics, including fears of job displacement."
-    },
-    {
-      "name": "AI testing automation",
-      "count": 38,
-      "description": "Covers AI's role in automating testing processes for software, products, and systems, including self-healing and intelligent test generation."
-    },
-    {
-      "name": "AI for design research",
-      "count": 30,
-      "description": "Focuses on AI applications used to inform, generate, or optimize design processes, including UI/UX and product design."
+      "count": 3,
+      "description": "The use of AI-generated or simulated users for testing and research purposes."
     },
     {
       "name": "AI customer insights",
-      "count": 30,
-      "description": "Articles about using AI to analyze customer feedback, behavior, and preferences to derive actionable business insights."
+      "count": 2,
+      "description": "Leveraging AI to analyze customer data and extract actionable insights for businesses."
+    },
+    {
+      "name": "AI survey tools",
+      "count": 2,
+      "description": "AI applications aimed at improving survey creation, targeting, and data analysis."
+    },
+    {
+      "name": "AI usability testing",
+      "count": 2,
+      "description": "AI's role in automating or enhancing the process of testing product usability."
     }
   ],
   "note": "Themes identified by analyzing articles from curated sources, Google News, HackerNews, and DEV.to this month."
