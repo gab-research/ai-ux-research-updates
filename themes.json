@@ -1,56 +1,56 @@
 {
   "month": "2026-12",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "themes": [
     {
-      "name": "AI coding assistants",
-      "count": 12,
-      "description": "Articles discussing AI tools and techniques used to assist developers in writing, reviewing, and understanding code."
-    },
-    {
       "name": "Agentic AI in research",
+      "count": 13,
+      "description": "Articles discussing AI agents that can perform research tasks, interact with systems, and execute complex workflows."
+    },
+    {
+      "name": "AI coding assistants",
+      "count": 11,
+      "description": "Content focused on AI tools that help developers write, review, debug, and refactor code."
+    },
+    {
+      "name": "AI research platform",
+      "count": 8,
+      "description": "Discussions around platforms or infrastructure specifically built for AI research and development."
+    },
+    {
+      "name": "AI-powered data analysis",
       "count": 7,
-      "description": "Content focused on AI agents that can perform research tasks autonomously, acting as independent researchers or assistants."
-    },
-    {
-      "name": "AI chatbot research",
-      "count": 4,
-      "description": "Articles exploring the use of AI chatbots for mental health support, research, or as evolving intelligent agents."
-    },
-    {
-      "name": "AI tool evaluation",
-      "count": 4,
-      "description": "Analysis and assessment of the effectiveness, limitations, and security of various AI tools and platforms."
-    },
-    {
-      "name": "AI for design & research",
-      "count": 4,
-      "description": "How AI is being applied to specific aspects of user experience design and research, such as app aesthetics and color palettes."
-    },
-    {
-      "name": "AI research tools broad",
-      "count": 3,
-      "description": "General discussion about AI tools and their applications across various research domains."
+      "description": "Articles detailing how AI is used to analyze large datasets, extract insights, and identify patterns."
     },
     {
       "name": "Synthetic users",
+      "count": 7,
+      "description": "Content related to the creation and use of artificial users or simulated interactions for testing and research."
+    },
+    {
+      "name": "AI testing automation",
+      "count": 7,
+      "description": "Focuses on the application of AI to automate various forms of testing, including software and hardware."
+    },
+    {
+      "name": "AI research tools",
+      "count": 6,
+      "description": "Articles that highlight or discuss specific AI tools designed to aid researchers in their work."
+    },
+    {
+      "name": "AI summarization",
+      "count": 5,
+      "description": "Content about AI's capability to condense long texts, meeting transcripts, or research papers into concise summaries."
+    },
+    {
+      "name": "AI for design & research",
+      "count": 5,
+      "description": "Articles exploring how AI is integrated into the design process and user research methodologies."
+    },
+    {
+      "name": "AI chatbot research",
       "count": 3,
-      "description": "The use of AI-generated or simulated users for testing and research purposes."
-    },
-    {
-      "name": "AI customer insights",
-      "count": 2,
-      "description": "Leveraging AI to analyze customer data and extract actionable insights for businesses."
-    },
-    {
-      "name": "AI survey tools",
-      "count": 2,
-      "description": "AI applications aimed at improving survey creation, targeting, and data analysis."
-    },
-    {
-      "name": "AI usability testing",
-      "count": 2,
-      "description": "AI's role in automating or enhancing the process of testing product usability."
+      "description": "Discussions specifically about the research and development of AI-powered chatbots and their applications."
     }
   ],
   "note": "Themes identified by analyzing articles from curated sources, Google News, HackerNews, and DEV.to this month."
