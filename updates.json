@@ -1,7 +1,7 @@
 {
   "title": "AI for UX Research",
   "subtitle": "Daily updates on AI applications improving UX research efficiency",
-  "lastUpdated": "2026-12-04T13:20:25.996Z",
+  "lastUpdated": "2026-12-04T23:05:52.904Z",
   "updates": [
     {
       "date": "2026-12-02",
@@ -497,7 +497,7 @@
     },
     {
       "date": "2026-11-10",
-      "title": "Singapore Airlines elevates travel & work with OpenAI technology",
+      "title": "Singapore Airlines elevates travel &amp; work with OpenAI technology",
       "summary": "Discover how Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot.",
       "content": "Singapore Airlines is leveraging OpenAI's advanced AI models, particularly through their API, to significantly improve customer experience and internal operations. By integrating these models, they've enhanced their Kris chatbot, leading to a remarkable doubling of customer satisfaction scores, demonstrating AI's power in direct customer interaction. Beyond support, this technology is also being used to enrich travel discovery for customers and boost the productivity of their employees, showcasing a holistic approach to AI implementation that touches multiple facets of their business. For UX researchers, this highlights the immense potential of AI to drive measurable improvements in key CX metrics and streamline complex workflows, offering tangible benefits that can be applied across various user journeys.",
       "category": "Conversational AI in research",

@@ -4,53 +4,53 @@
   "themes": [
     {
       "name": "Agentic AI in research",
-      "count": 27,
-      "description": "Focuses on AI agents that can perform research tasks autonomously or semi-autonomously, often involving complex workflows and decision-making."
+      "count": 19,
+      "description": "Articles discussing AI agents or autonomous systems used to conduct, analyze, or manage research processes."
     },
     {
       "name": "AI coding assistants",
-      "count": 16,
-      "description": "Details tools and techniques where AI helps developers write, review, debug, and optimize code."
-    },
-    {
-      "name": "Synthetic users",
-      "count": 13,
-      "description": "Covers the creation and use of AI-generated personas or simulated users for testing and research purposes."
-    },
-    {
-      "name": "AI testing automation",
-      "count": 12,
-      "description": "Highlights AI's role in automating software testing, quality assurance, and performance checks."
-    },
-    {
-      "name": "AI chatbot research",
-      "count": 11,
-      "description": "Examines studies and discussions related to the use, impact, and research on AI-powered chatbots."
-    },
-    {
-      "name": "AI research tools",
-      "count": 10,
-      "description": "Features articles discussing AI applications and platforms designed to aid researchers in various domains."
+      "count": 14,
+      "description": "Content focusing on AI tools that assist developers and researchers in writing, debugging, and optimizing code."
     },
     {
       "name": "AI survey tools",
-      "count": 9,
-      "description": "Covers AI applications specifically for creating, distributing, and analyzing surveys."
+      "count": 13,
+      "description": "Articles about AI-powered platforms and techniques for creating, distributing, and analyzing surveys."
     },
     {
-      "name": "AI design & research",
+      "name": "AI chatbot research",
+      "count": 13,
+      "description": "Research and discussion on the use, impact, and safety of AI chatbots in various contexts, including mental health and information seeking."
+    },
+    {
+      "name": "AI testing automation",
+      "count": 13,
+      "description": "Articles detailing the use of AI to automate testing processes for software, hardware, and robotic systems."
+    },
+    {
+      "name": "Synthetic users",
       "count": 8,
-      "description": "Explores AI's direct application in the design process and user research activities, including generative design and UX insights."
+      "description": "Content exploring the creation and use of simulated users or personas for research, testing, and analysis."
     },
     {
-      "name": "AI customer insights",
-      "count": 3,
-      "description": "Focuses on how AI is used to extract and analyze insights from customer data and interactions."
+      "name": "AI research tools",
+      "count": 7,
+      "description": "Articles highlighting specific AI-powered tools and platforms designed to aid researchers in their work."
     },
     {
-      "name": "AI-powered data analysis",
+      "name": "AI for design & research",
+      "count": 5,
+      "description": "Discussions on how AI is being integrated into the broader fields of design and research practices."
+    },
+    {
+      "name": "AI summarization",
       "count": 3,
-      "description": "Discusses AI techniques and tools used for analyzing large datasets to uncover patterns and derive meaning."
+      "description": "Articles focusing on AI's capability to condense large amounts of information into concise summaries."
+    },
+    {
+      "name": "AI recruitment research",
+      "count": 7,
+      "description": "Research and analysis on the impact of AI on recruitment processes, job markets, and the skills needed."
     }
   ],
   "note": "Themes identified by analyzing articles from curated sources, Google News, HackerNews, and DEV.to this month."
