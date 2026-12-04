@@ -1,7 +1,7 @@
 {
   "title": "AI for UX Research",
   "subtitle": "Daily updates on AI applications improving UX research efficiency",
-  "lastUpdated": "2026-12-03T17:59:42.316Z",
+  "lastUpdated": "2026-12-04T13:20:25.996Z",
   "updates": [
     {
       "date": "2026-12-02",
@@ -14,18 +14,6 @@
         "url": "https://brasil.uxdesign.cc/o-que-a-curadoria-as-metricas-e-o-ux-writing-revelaram-em-uma-ia-de-consorcio-b433acb626ff?source=rss----6f71781500a4---4"
       },
       "analysis": "At Nubank, this approach directly aligns with our commitment to transparent and user-centric digital experiences. When developing or evaluating AI for products like our PIX functionality, loan applications, or even the card activation flow, UX researchers can apply these principles. For instance, when an AI assists in personalizing loan offers, curating the data it learns from to reflect diverse customer segments is paramount. Metrics should go beyond conversion rates to include user satisfaction with the offer's clarity and perceived fairness. UX Writing is critical in ensuring any AI-generated explanations or follow-ups are easy to understand and build trust, preventing confusion during onboarding or when a customer needs support.\n\nTo implement this, researchers should advocate for robust data curation processes when AI teams are involved, ensuring training datasets are representative and free from bias. They should also collaborate closely with product managers and data scientists to define user-centric metrics that capture the qualitative aspects of AI interactions, not just quantitative outcomes. For example, in our insurance product offerings, the AI might suggest specific coverage, and we need metrics that assess user comprehension and confidence in those suggestions. Guardrails should include rigorous A/B testing of AI-driven features with human oversight, ensuring the AI's language is consistently on-brand and empathetic, especially in sensitive financial situations. Limitations include the potential for AI to oversimplify complex financial decisions, requiring careful design to ensure users retain agency and access to human support when needed."
-    },
-    {
-      "date": "2026-12-02",
-      "title": "50 Tough Lessons for UX",
-      "summary": "50 blunt lessons UX professionals would rather ignore, each supported by data or decades of practice. Users won’t meet you halfway. Design costs more and decides less than designers believe. Research sees less than it claims, and confidence isn’t evidence. Inside the office, g...",
-      "content": "Jakob Nielsen's \"50 Tough Lessons for UX\" offers a sobering reality check for the field, emphasizing that user behavior is inherently resistant to change and that the perceived impact of design is often overstated.  For UX researchers, this means acknowledging the limitations of our own methodologies, recognizing that our insights are never exhaustive and that \"confidence isn't evidence.\" The practical implication is a need for more humility, rigorous validation of findings, and a strategic focus on what truly influences user adoption and satisfaction, rather than assuming users will adapt to our designs.",
-      "category": "AI-powered data analysis",
-      "source": {
-        "name": "Jakob Nielsen (Substack)",
-        "url": "https://jakobnielsenphd.substack.com/p/tough-lessons-ux"
-      },
-      "analysis": "At Nubank, these lessons should be integrated into our foundational research practices.  Instead of solely relying on qualitative insights from user interviews about hypothetical scenarios, we should prioritize observational studies and A/B testing for critical flows like PIX transfers or loan applications. This forces us to confront the reality that users won't 'meet us halfway' in understanding complex features; we must design for their current mental models and cognitive load.  This also challenges our confidence in research findings; every insight, especially those driving significant product decisions, needs to be triangulated with quantitative data or validated through subsequent testing, particularly for sensitive areas like onboarding or insurance policy understanding.\n\nResearchers should actively question the scope and certainty of their findings. For instance, after a card activation usability test, instead of concluding 'users understand the process,' a more accurate reflection might be 'under ideal conditions, 80% of users successfully activated their card, but 20% struggled with a specific prompt, which requires further investigation and iteration.'  This approach necessitates a more iterative research cycle, where initial findings inform hypothesis generation for subsequent, more controlled experiments.  Guardrails include ensuring that this critical lens doesn't lead to analysis paralysis.  We still need to make product decisions, but this framework encourages evidence-based decision-making that is grounded in observed user behavior rather than designer assumptions.  We should also maintain a healthy skepticism of our own biases and those of stakeholders who may be overly invested in specific design solutions."
     },
     {
       "date": "2026-12-01",
