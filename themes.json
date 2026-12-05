@@ -3,54 +3,54 @@
   "updated": "2026-12-05",
   "themes": [
     {
-      "name": "AI research tools",
-      "count": 25,
-      "description": "New AI tool launches, reviews, and platforms built for research workflows."
-    },
-    {
-      "name": "Survey optimization",
-      "count": 23,
-      "description": "AI tools for designing better surveys, reducing bias, and analyzing responses."
-    },
-    {
-      "name": "Conversational AI in research",
-      "count": 17,
-      "description": "Chatbots, virtual assistants, and voice AI in research contexts."
+      "name": "Agentic AI in research",
+      "count": 22,
+      "description": "Articles discussing AI agents performing research tasks autonomously or semi-autonomously."
     },
     {
       "name": "AI coding assistants",
-      "count": 12,
-      "description": "Copilot, Claude Code, Cursor, and other AI tools for code generation and development."
+      "count": 16,
+      "description": "Content focused on AI tools that help developers write, debug, and understand code."
     },
     {
-      "name": "AI workforce impact",
-      "count": 10,
-      "description": "AI replacing roles, future of work, skills gap, reskilling, and organizational change."
+      "name": "AI testing automation",
+      "count": 15,
+      "description": "Focuses on AI's role in automating software testing processes, including test generation and execution."
     },
     {
-      "name": "AI ethics in research",
+      "name": "AI summarization",
       "count": 8,
-      "description": "Bias, fairness, responsible AI, privacy, and trust in research."
+      "description": "Articles detailing AI's use in condensing large amounts of text into concise summaries."
     },
     {
-      "name": "AI content generation",
+      "name": "Synthetic users",
+      "count": 13,
+      "description": "Explores the use of AI-generated personas or data to simulate user behavior for testing and research."
+    },
+    {
+      "name": "AI survey tools",
+      "count": 11,
+      "description": "Covers AI applications specifically designed for creating, distributing, and analyzing surveys."
+    },
+    {
+      "name": "AI research tools",
+      "count": 10,
+      "description": "Broad category for AI-powered tools that assist researchers in various stages of the research process."
+    },
+    {
+      "name": "AI chatbot research",
+      "count": 10,
+      "description": "Investigates the use and impact of AI chatbots in research contexts, including user interactions and studies."
+    },
+    {
+      "name": "AI sentiment feedback",
       "count": 6,
-      "description": "AI writing, report generation, UX copy, and content creation."
+      "description": "Articles focused on AI's capability to analyze and understand user sentiment from feedback and reviews."
     },
     {
-      "name": "AI-powered data analysis",
+      "name": "AI customer insights",
       "count": 5,
-      "description": "Automated data analysis, clustering, segmentation, and pattern detection."
-    },
-    {
-      "name": "Interview analysis",
-      "count": 4,
-      "description": "AI-assisted interview transcription, coding, and qualitative analysis."
-    },
-    {
-      "name": "Agentic AI in research",
-      "count": 4,
-      "description": "Autonomous AI agents running research tasks, multi-agent frameworks, and orchestration."
+      "description": "Discusses how AI is used to extract valuable insights from customer data and interactions."
     }
   ],
   "note": "Themes identified by analyzing articles from curated sources, Google News, HackerNews, and DEV.to this month."
