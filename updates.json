@@ -1,7 +1,7 @@
 {
   "title": "AI for UX Research",
   "subtitle": "Daily updates on AI applications improving UX research efficiency",
-  "lastUpdated": "2026-12-04T23:05:52.904Z",
+  "lastUpdated": "2026-12-05T07:17:00.837Z",
   "updates": [
     {
       "date": "2026-12-02",
@@ -497,7 +497,7 @@
     },
     {
       "date": "2026-11-10",
-      "title": "Singapore Airlines elevates travel &amp; work with OpenAI technology",
+      "title": "Singapore Airlines elevates travel & work with OpenAI technology",
       "summary": "Discover how Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot.",
       "content": "Singapore Airlines is leveraging OpenAI's advanced AI models, particularly through their API, to significantly improve customer experience and internal operations. By integrating these models, they've enhanced their Kris chatbot, leading to a remarkable doubling of customer satisfaction scores, demonstrating AI's power in direct customer interaction. Beyond support, this technology is also being used to enrich travel discovery for customers and boost the productivity of their employees, showcasing a holistic approach to AI implementation that touches multiple facets of their business. For UX researchers, this highlights the immense potential of AI to drive measurable improvements in key CX metrics and streamline complex workflows, offering tangible benefits that can be applied across various user journeys.",
       "category": "Conversational AI in research",
@@ -569,33 +569,9 @@
     },
     {
       "date": "2026-11-05",
-      "title": "Design by numbers: is AI ruining UX or just pouring gasoline on the fire?",
-      "summary": "Design by numbers: is AI ruining UX or just pouring gasoline on the fire?",
-      "content": "This article from UX Collective explores the dual nature of Artificial Intelligence in UX research, questioning whether it's a detrimental force or an accelerant for existing trends. It delves into how AI-powered tools are transforming data analysis, user segmentation, and even content generation within UX, potentially leading to more efficient processes and scalable insights. However, it also raises critical concerns about the risk of AI reinforcing biases, homogenizing user experiences, and diminishing the nuanced understanding that human researchers provide, making it crucial for UX professionals to critically evaluate and ethically integrate these technologies.",
-      "category": "AI research tools",
-      "source": {
-        "name": "UX Collective (Medium)",
-        "url": "https://uxdesign.cc/design-by-numbers-is-ai-ruining-ux-or-just-pouring-gasoline-on-the-fire-24164d49e422?source=rss----138adf9c44c---4"
-      },
-      "analysis": "At Nubank, the \"Design by Numbers\" article's themes can significantly impact our research workflow, especially in areas like analyzing large datasets from PIX transactions or understanding user behavior during loan applications. Researchers can leverage AI for initial hypothesis generation by identifying patterns in user feedback across different products like credit card activations or insurance onboarding. This allows us to move faster from raw data to actionable insights, freeing up time for deeper qualitative exploration.\n\nTo apply this, researchers should integrate AI-powered analytics tools for sentiment analysis of customer support interactions, identifying friction points in the onboarding flow. However, it's crucial to establish guardrails. AI should augment, not replace, human judgment. For instance, while AI might flag a trend in early loan application rejections, a human researcher must investigate the *why* behind it, perhaps through user interviews, to avoid perpetuating algorithmic biases. We must also prioritize transparency and ethical considerations, ensuring our AI-driven insights align with Nubank's commitment to fair and accessible financial services for all Brazilians."
-    },
-    {
-      "date": "2026-11-05",
-      "title": "Franklin Templeton uses OpenAI to support investment research",
-      "summary": "Starting with equity research, Franklin Templeton is developing AI workflows to help portfolio managers compare research views and examine investment risks.",
-      "content": "Franklin Templeton is integrating OpenAI's technology to enhance its investment research processes, specifically focusing on equity research. By leveraging AI, portfolio managers can now more efficiently analyze and synthesize diverse research perspectives, allowing for a more robust evaluation of investment opportunities and associated risks. This development is significant for UX researchers as it highlights the growing application of AI in complex analytical domains, moving beyond basic text generation. The practical implication for UX is understanding how AI can augment expert decision-making, potentially streamlining information synthesis and risk assessment phases, which could inform the design of financial tools and platforms.",
-      "category": "AI coding assistants",
-      "source": {
-        "name": "OpenAI Blog",
-        "url": "https://openai.com/index/franklin-templeton"
-      },
-      "analysis": "At Nubank, this AI application in research could be integrated into our internal market intelligence and competitive analysis workflows. Imagine using AI to quickly summarize competitor offerings in the PIX space or analyze emerging trends in the digital insurance market. Researchers could leverage AI to process large volumes of user feedback from loan applications or card activation flows, identifying nuanced patterns in user sentiment and pain points more rapidly than manual analysis. This could free up valuable researcher time for deeper qualitative exploration and strategic thinking.\n\nTo apply this, our research teams could explore using AI-powered tools for summarizing customer reviews, identifying common themes in usability testing sessions for our onboarding flow, or even generating initial hypotheses based on aggregated user data. However, it's crucial to establish clear guardrails. AI outputs should always be treated as supplementary insights, not definitive conclusions. Researchers must critically evaluate AI-generated summaries for bias, accuracy, and completeness, cross-referencing with primary research findings. For instance, AI might suggest a pattern in insurance feedback, but a UX researcher would still need to conduct interviews to understand the 'why' behind that pattern and validate the AI's interpretation."
-    },
-    {
-      "date": "2026-11-05",
       "title": "Formally verifying agent-written full-stack web apps with PDD Kit",
       "summary": "AI agents can generate code at a scale that’s hard for humans to review line-by-line. PDD Kit helps ensure the code is doing what the developer intended by creating formal specifications and testing against them. It converts developer intent into a Verus specification, proves...",
-      "content": "This Microsoft Research paper introduces PDD Kit, a novel system designed to formally verify code generated by AI agents. As AI increasingly contributes to software development, the sheer volume of code produced can overwhelm human review processes. PDD Kit addresses this by translating developer intent into formal specifications that can be programmatically verified, ensuring the AI-generated code aligns with intended functionality. For UX researchers, this is critical as it provides a mechanism to guarantee that the user-facing features and interactions built by AI agents behave as designed, maintaining the integrity of the user experience and preventing subtle bugs that could negatively impact user trust, especially in sensitive financial applications.",
+      "content": "AI agents can generate code at a scale that’s hard for humans to review line-by-line. PDD Kit helps ensure the code is doing what the developer intended by creating formal specifications and testing against them. It converts developer intent into a Verus specification, proves AI-generated code meets it for every input, and uses tests where proofs aren't practical. Developers review intent, not every line. The post Formally verifying agent-written full-stack web apps with PDD Kit appeared first on Microsoft Research.",
       "category": "Survey optimization",
       "source": {
         "name": "Microsoft Research",
