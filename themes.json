@@ -3,54 +3,54 @@
   "updated": "2026-12-06",
   "themes": [
     {
-      "name": "AI research tools",
-      "count": 29,
-      "description": "New AI tool launches, reviews, and platforms built for research workflows."
+      "name": "Agentic AI in research",
+      "count": 19,
+      "description": "Articles discussing AI agents that can autonomously perform research tasks, make decisions, and interact with systems to achieve research goals."
     },
     {
-      "name": "Survey optimization",
-      "count": 21,
-      "description": "AI tools for designing better surveys, reducing bias, and analyzing responses."
-    },
-    {
-      "name": "Conversational AI in research",
-      "count": 20,
-      "description": "Chatbots, virtual assistants, and voice AI in research contexts."
+      "name": "Synthetic users",
+      "count": 17,
+      "description": "Content focused on the creation and use of AI-generated personas or user simulations for testing, research, and content creation."
     },
     {
       "name": "AI coding assistants",
-      "count": 20,
-      "description": "Copilot, Claude Code, Cursor, and other AI tools for code generation and development."
+      "count": 15,
+      "description": "Discussions about AI tools designed to help developers write, debug, and understand code, often integrated into IDEs or as standalone agents."
     },
     {
-      "name": "AI ethics in research",
-      "count": 7,
-      "description": "Bias, fairness, responsible AI, privacy, and trust in research."
+      "name": "AI research tools",
+      "count": 12,
+      "description": "Articles detailing various AI-powered applications and platforms specifically built to aid researchers in their data collection, analysis, and discovery processes."
     },
     {
-      "name": "AI-powered data analysis",
-      "count": 7,
-      "description": "Automated data analysis, clustering, segmentation, and pattern detection."
+      "name": "AI chatbot research",
+      "count": 10,
+      "description": "Content exploring the use, impact, and research surrounding AI chatbots, including their role in user interaction, mental health, and information retrieval."
     },
     {
-      "name": "AI workforce impact",
+      "name": "AI testing automation",
+      "count": 10,
+      "description": "Articles focused on the application of AI to automate software testing processes, including test case generation, execution, and analysis."
+    },
+    {
+      "name": "AI customer insights",
       "count": 6,
-      "description": "AI replacing roles, future of work, skills gap, reskilling, and organizational change."
+      "description": "Content that examines how AI is used to extract, analyze, and leverage customer data for understanding behavior, preferences, and market trends."
     },
     {
-      "name": "Predictive UX",
-      "count": 4,
-      "description": "Personalization, recommendation engines, and predictive user analytics."
-    },
-    {
-      "name": "Agentic AI in research",
+      "name": "AI summarization",
       "count": 3,
-      "description": "Autonomous AI agents running research tasks, multi-agent frameworks, and orchestration."
+      "description": "Articles discussing the use of AI to condense large volumes of text or data into concise summaries for quick understanding and insight extraction."
     },
     {
-      "name": "AI for design & research",
-      "count": 2,
-      "description": "Design tools and prototyping with a research or usability testing connection."
+      "name": "AI sentiment feedback",
+      "count": 3,
+      "description": "Discussions about AI tools and techniques used to analyze and understand the emotional tone and opinions expressed in user feedback and text data."
+    },
+    {
+      "name": "AI for design research",
+      "count": 3,
+      "description": "Content that explores how AI is being integrated into the design process to assist with research, ideation, and prototyping."
     }
   ],
   "note": "Themes identified by analyzing articles from curated sources, Google News, HackerNews, and DEV.to this month."
