@@ -1,56 +1,56 @@
 {
   "month": "2026-12",
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "themes": [
     {
       "name": "Agentic AI in research",
-      "count": 27,
-      "description": "Articles discussing AI agents capable of performing research tasks autonomously or semi-autonomously."
+      "count": 37,
+      "description": "Articles discussing AI agents that can autonomously perform research tasks, make decisions, and interact with systems."
     },
     {
       "name": "AI coding assistants",
-      "count": 23,
-      "description": "Content focused on AI tools that help developers write, debug, and optimize code."
+      "count": 29,
+      "description": "Content focused on AI tools and platforms that assist developers in writing, debugging, and reviewing code."
     },
     {
       "name": "Synthetic users",
-      "count": 15,
-      "description": "Articles exploring the use of AI-generated personas or users for testing and research."
+      "count": 20,
+      "description": "Research and discussions around using AI-generated personas or simulated users for testing and insights."
     },
     {
       "name": "AI research tools",
-      "count": 14,
-      "description": "General articles discussing various AI-powered tools and platforms used in research activities."
+      "count": 19,
+      "description": "Articles detailing specific AI-powered software and platforms designed to aid researchers in various stages of their work."
     },
     {
-      "name": "AI for product research",
-      "count": 9,
-      "description": "Focuses on AI applications specifically for understanding product performance, market fit, and user needs."
-    },
-    {
-      "name": "AI sentiment feedback",
-      "count": 8,
-      "description": "Content related to using AI to analyze and understand user sentiment from feedback and reviews."
-    },
-    {
-      "name": "AI workforce impact",
-      "count": 14,
-      "description": "Articles discussing how AI is affecting jobs, hiring, and the future of work."
-    },
-    {
-      "name": "AI chatbot research",
-      "count": 13,
-      "description": "Research and discussion surrounding the use, impact, and safety of AI chatbots."
+      "name": "AI for design research",
+      "count": 17,
+      "description": "Content exploring how AI is applied to design processes, including ideation, prototyping, and user experience research."
     },
     {
       "name": "AI testing automation",
-      "count": 11,
-      "description": "Focuses on AI's role in automating software testing processes, including bug detection and quality assurance."
+      "count": 17,
+      "description": "Focuses on AI's role in automating software testing, identifying bugs, and ensuring product quality."
     },
     {
-      "name": "AI research tools broad",
-      "count": 7,
-      "description": "Articles about a wide range of AI tools applicable across various research disciplines."
+      "name": "AI summarization",
+      "count": 15,
+      "description": "Articles related to AI's capability to condense large volumes of text or data into concise summaries and insights."
+    },
+    {
+      "name": "AI sentiment feedback",
+      "count": 12,
+      "description": "Content covering the use of AI to analyze and understand user emotions, opinions, and feedback from various sources."
+    },
+    {
+      "name": "AI chatbot research",
+      "count": 12,
+      "description": "Articles specifically examining the use, impact, and research surrounding AI-powered conversational agents."
+    },
+    {
+      "name": "AI for user research",
+      "count": 12,
+      "description": "Content detailing how AI is integrated into user research methodologies for data collection and analysis."
     }
   ],
   "note": "Themes identified by analyzing articles from curated sources, Google News, HackerNews, and DEV.to this month."
