@@ -1,56 +1,56 @@
 {
   "month": "2026-12",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "themes": [
     {
       "name": "Agentic AI in research",
-      "count": 37,
-      "description": "Articles discussing AI agents that can autonomously perform research tasks, make decisions, and interact with systems."
+      "count": 22,
+      "description": "Articles focusing on AI agents that perform research tasks autonomously or semi-autonomously, including their capabilities, limitations, and applications."
     },
     {
       "name": "AI coding assistants",
-      "count": 29,
-      "description": "Content focused on AI tools and platforms that assist developers in writing, debugging, and reviewing code."
+      "count": 21,
+      "description": "Content discussing AI tools that assist developers with writing, debugging, reviewing, and understanding code."
     },
     {
       "name": "Synthetic users",
-      "count": 20,
-      "description": "Research and discussions around using AI-generated personas or simulated users for testing and insights."
+      "count": 17,
+      "description": "Research and discussions on using AI to create simulated users or personas for testing and research purposes."
     },
     {
       "name": "AI research tools",
-      "count": 19,
-      "description": "Articles detailing specific AI-powered software and platforms designed to aid researchers in various stages of their work."
+      "count": 16,
+      "description": "Articles about platforms, software, and services designed to augment or automate various aspects of the research process."
     },
     {
-      "name": "AI for design research",
-      "count": 17,
-      "description": "Content exploring how AI is applied to design processes, including ideation, prototyping, and user experience research."
+      "name": "AI usability testing",
+      "count": 5,
+      "description": "Content related to using AI for automating or enhancing usability testing processes and analysis."
     },
     {
-      "name": "AI testing automation",
-      "count": 17,
-      "description": "Focuses on AI's role in automating software testing, identifying bugs, and ensuring product quality."
-    },
-    {
-      "name": "AI summarization",
-      "count": 15,
-      "description": "Articles related to AI's capability to condense large volumes of text or data into concise summaries and insights."
-    },
-    {
-      "name": "AI sentiment feedback",
-      "count": 12,
-      "description": "Content covering the use of AI to analyze and understand user emotions, opinions, and feedback from various sources."
+      "name": "AI for design & research",
+      "count": 5,
+      "description": "Broad applications of AI specifically within the domains of design and UX research, encompassing various tools and methodologies."
     },
     {
       "name": "AI chatbot research",
-      "count": 12,
-      "description": "Articles specifically examining the use, impact, and research surrounding AI-powered conversational agents."
+      "count": 14,
+      "description": "Studies and analyses focused on the use, impact, and behavior of AI chatbots in different contexts, including user interaction and research."
     },
     {
-      "name": "AI for user research",
+      "name": "AI testing automation",
       "count": 12,
-      "description": "Content detailing how AI is integrated into user research methodologies for data collection and analysis."
+      "description": "Articles detailing the use of AI in automating software testing processes, including various types of testing and tools."
+    },
+    {
+      "name": "AI summarization",
+      "count": 12,
+      "description": "Discussions and applications of AI for condensing large amounts of text or data into concise summaries."
+    },
+    {
+      "name": "AI sentiment feedback",
+      "count": 9,
+      "description": "Content related to using AI to analyze and understand user sentiment, feedback, and opinions from various sources."
     }
   ],
   "note": "Themes identified by analyzing articles from curated sources, Google News, HackerNews, and DEV.to this month."
