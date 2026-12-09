@@ -4,53 +4,53 @@
   "themes": [
     {
       "name": "Agentic AI in research",
-      "count": 22,
-      "description": "Articles focusing on AI agents that perform research tasks autonomously or semi-autonomously, including their capabilities, limitations, and applications."
+      "count": 32,
+      "description": "Focuses on AI agents that can autonomously perform research tasks, make decisions, and interact with systems to achieve research objectives."
     },
     {
       "name": "AI coding assistants",
-      "count": 21,
-      "description": "Content discussing AI tools that assist developers with writing, debugging, reviewing, and understanding code."
+      "count": 27,
+      "description": "Covers AI tools that assist developers and researchers in writing, debugging, and understanding code."
     },
     {
-      "name": "Synthetic users",
+      "name": "AI summarization",
       "count": 17,
-      "description": "Research and discussions on using AI to create simulated users or personas for testing and research purposes."
+      "description": "Articles discussing the use of AI to condense large amounts of text, data, or research findings into concise summaries."
     },
     {
       "name": "AI research tools",
       "count": 16,
-      "description": "Articles about platforms, software, and services designed to augment or automate various aspects of the research process."
-    },
-    {
-      "name": "AI usability testing",
-      "count": 5,
-      "description": "Content related to using AI for automating or enhancing usability testing processes and analysis."
-    },
-    {
-      "name": "AI for design & research",
-      "count": 5,
-      "description": "Broad applications of AI specifically within the domains of design and UX research, encompassing various tools and methodologies."
+      "description": "Encompasses articles about AI-powered tools designed to aid researchers in various aspects of their work, from data collection to analysis."
     },
     {
       "name": "AI chatbot research",
-      "count": 14,
-      "description": "Studies and analyses focused on the use, impact, and behavior of AI chatbots in different contexts, including user interaction and research."
+      "count": 15,
+      "description": "Explores the use of AI chatbots for research purposes, including user interaction, data gathering, and understanding conversational dynamics."
     },
     {
-      "name": "AI testing automation",
-      "count": 12,
-      "description": "Articles detailing the use of AI in automating software testing processes, including various types of testing and tools."
+      "name": "AI survey tools",
+      "count": 15,
+      "description": "Articles detailing AI applications for creating, distributing, and analyzing surveys, as well as generating insights from survey data."
     },
     {
-      "name": "AI summarization",
+      "name": "AI workforce impact",
+      "count": 13,
+      "description": "Examines how AI is affecting jobs, employment, and the skills required in various industries, including research and design."
+    },
+    {
+      "name": "AI for product management",
       "count": 12,
-      "description": "Discussions and applications of AI for condensing large amounts of text or data into concise summaries."
+      "description": "Covers the application of AI in product discovery, strategy, roadmap planning, and managing the product lifecycle."
     },
     {
       "name": "AI sentiment feedback",
-      "count": 9,
-      "description": "Content related to using AI to analyze and understand user sentiment, feedback, and opinions from various sources."
+      "count": 11,
+      "description": "Focuses on using AI to analyze and understand user sentiment, feedback, and opinions from various sources."
+    },
+    {
+      "name": "AI design research",
+      "count": 11,
+      "description": "Articles that discuss how AI is being used to inform, augment, or automate aspects of the design research process."
     }
   ],
   "note": "Themes identified by analyzing articles from curated sources, Google News, HackerNews, and DEV.to this month."

@@ -1,8 +1,68 @@
 {
   "title": "AI for UX Research",
   "subtitle": "Daily updates on AI applications improving UX research efficiency",
-  "lastUpdated": "2026-12-09T01:46:16.952Z",
+  "lastUpdated": "2026-12-09T23:19:09.184Z",
   "updates": [
+    {
+      "date": "2026-12-09",
+      "title": "AI slop has an author",
+      "summary": "When AI-assisted work is sloppy, is it the tool that should get the blame? Continue reading on UX Collective »",
+      "content": "This article argues that the perceived 'sloppiness' of AI-generated content isn't solely attributable to the AI tools themselves, but rather to how researchers choose to wield them. It emphasizes that AI is a co-pilot, not an autonomous agent, and the responsibility for the quality of research outputs ultimately rests with the human researcher. For UX researchers at Nubank, this means critically evaluating AI-generated insights, synthesizing them with human judgment, and understanding that AI is an augmentation, not a replacement, for deep understanding of our users and their journeys, such as navigating the PIX transfer process or understanding loan application friction.",
+      "category": "AI research tools",
+      "source": {
+        "name": "UX Collective (Medium)",
+        "url": "https://uxdesign.cc/ai-slop-has-an-author-d4b12d6cf058?source=rss----138adf9c44c---4"
+      },
+      "analysis": "At Nubank, this article's premise is crucial for integrating AI ethically and effectively into our research workflow. Instead of treating AI as a magic bullet for generating interview scripts or synthesizing user feedback, researchers should view it as a powerful assistant. For instance, AI can help draft initial sets of open-ended questions for surveys on new product features like our recently launched insurance offerings, or even provide a first pass at summarizing qualitative interview transcripts related to card activation. However, the researcher's role is to refine, validate, and add the nuanced interpretation that AI currently lacks.\n\nResearchers should apply this by always fact-checking and critically examining AI-generated outputs. If an AI suggests a user pain point during onboarding, a researcher must verify this through direct observation or further inquiry, cross-referencing with existing data. Guardrails are essential: AI outputs should never be presented as definitive without human validation. We must maintain a \"human-in-the-loop\" approach, ensuring that our deep understanding of the Brazilian market and Nubank's unique user base, from digital literacy to financial habits, guides the AI, not the other way around. This proactive approach ensures we continue to build trust and deliver exceptional experiences across all our products and services."
+    },
+    {
+      "date": "2026-12-09",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "summary": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+      "content": "Google's Policy Compass initiative introduces an AI assistant designed to aid policymakers in South Africa by simulating the potential impacts of draft legislation. This tool leverages AI to analyze how proposed policies might affect various aspects of society and the economy, allowing for iterative refinement before implementation. For UX researchers, this signals a shift towards AI-powered simulation tools that can proactively identify potential user pain points or unintended consequences of product features and policies. The practical implication is the potential for UX teams to use similar AI-driven foresight to test and validate proposed product changes, service adjustments, or even internal process improvements, leading to more robust and user-centric outcomes.",
+      "category": "AI for design & research",
+      "source": {
+        "name": "Google AI Blog",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/"
+      },
+      "analysis": "At Nubank, an AI research assistant like Policy Compass could significantly enhance our understanding of user behavior and the impact of new features before launch. For instance, before rolling out changes to the PIX transfer flow or introducing a new loan product, we could use a simulated environment to test how different policy decisions within the product might affect user adoption, satisfaction, or even fraud risk. This aligns with our iterative approach to product development, allowing us to de-risk changes and prioritize user experience early on.\n\nResearchers should explore applying this concept to test hypotheses about user reactions to new onboarding flows, insurance policy adjustments, or even credit card activation processes. Imagine simulating how a change in our credit assessment algorithm might impact loan approvals for different customer segments or how a new feature within the credit card management section might affect user engagement. The guardrail here is that these AI simulations are predictive, not definitive; they should supplement, not replace, traditional qualitative and quantitative user research methods. We must always validate AI-driven insights with real user feedback, ensuring the AI doesn't introduce its own biases or overlook nuanced human factors critical to our customer relationships."
+    },
+    {
+      "date": "2026-12-09",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "content": "This article highlights a groundbreaking collaboration between Mazda and OpenAI, leveraging AI agents powered by OpenAI's technology to revolutionize automotive design.  By employing advanced simulations, they're able to rapidly iterate and test critical aspects like crashworthiness and aerodynamic efficiency. This approach not only accelerates the design process but also allows for the exploration of novel solutions that might be difficult or time-consuming to discover through traditional methods, ultimately leading to safer and more efficient vehicles.",
+      "category": "AI for design & research",
+      "source": {
+        "name": "OpenAI Blog",
+        "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+      },
+      "analysis": "At Nubank, this concept of AI-driven simulation for design iteration has significant potential for optimizing user experiences. For instance, we could use AI agents to simulate user interactions with new features, such as the PIX transfer flow or the onboarding process for new customers. By creating virtual user personas and scenarios, we can predict potential usability issues or points of friction before investing in full-scale prototyping or development, similar to how Mazda tests crash components.\n\nResearchers could leverage this by building or adapting AI models to test different UI layouts for loan applications, or to simulate how users might interact with a new insurance product onboarding. The key would be to define specific user goals and metrics (e.g., completion time, error rates, perceived ease of use) for the AI to optimize against. However, it's crucial to remember these simulations are a supplement, not a replacement, for real user testing. The \"human element\" of empathy, emotional response, and contextual understanding remains paramount, especially in sensitive financial flows like card activation or dispute resolution."
+    },
+    {
+      "date": "2026-12-09",
+      "title": "How much water and electricity does AI use?",
+      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "content": "This OpenAI blog post details new research quantifying the environmental impact of AI models like ChatGPT and Codex, specifically their consumption of energy and water, and the resulting emissions per query.  For UX researchers at Nubank, understanding this hidden cost of AI is crucial as we increasingly leverage AI-powered tools for tasks such as sentiment analysis on customer feedback, generative AI for drafting user-facing copy, and AI-driven personalization within our app. This awareness allows us to advocate for more efficient AI solutions and consider the ethical implications of our tool choices, potentially influencing the development of more sustainable AI features within Nubank's product ecosystem.",
+      "category": "Conversational AI in research",
+      "source": {
+        "name": "OpenAI Blog",
+        "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+      },
+      "analysis": "At Nubank, this research is directly relevant to our ongoing efforts to integrate AI responsibly into research operations. Researchers can begin by cataloging the AI tools currently in use across departments – from automated survey analysis to generative AI for persona development or even early-stage AI for fraud detection in PIX transactions. The key takeaway is to move beyond the functional benefits of AI and consider the environmental footprint. This understanding should inform our vendor selection process, prompting us to ask potential AI partners about their energy efficiency and sustainability commitments. For example, when evaluating a new AI tool for analyzing customer support tickets related to loan applications or insurance claims, we should prioritize vendors demonstrating a commitment to reducing their environmental impact.\n\nFurthermore, this knowledge should be embedded in our research planning and design phases. If we're exploring AI for generating personalized onboarding flows or recommendations for new credit card users, we should encourage teams to explore models known for their efficiency, or even consider phased rollouts with careful monitoring of AI usage. This isn't about abandoning AI, but about making informed choices. We can also contribute by providing feedback to AI providers on the need for greater transparency regarding these metrics, and by fostering internal discussions about optimizing AI prompts and usage to minimize resource consumption, much like we aim to optimize financial flows for our customers."
+    },
+    {
+      "date": "2026-12-09",
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a form...",
+      "content": "The MIT Technology Review article examines the accuracy of a 2025 report, \"AI 2027,\" which made highly detailed predictions about AI's trajectory. The original report, authored by Daniel Kokotajlo of the AI Futures Project, aimed to forecast specific AI advancements over subsequent months and years.  This retrospective analysis is crucial for UX researchers as it highlights the inherent challenges and potential inaccuracies in long-term AI forecasting, informing our strategies for integrating AI tools and anticipating future user needs and technological shifts. Understanding the limitations of such predictions helps us focus on adaptable research methods and grounded AI adoption rather than chasing speculative futures.",
+      "category": "Survey optimization",
+      "source": {
+        "name": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/"
+      },
+      "analysis": "At Nubank, the insights from this article directly inform our ongoing exploration of AI in UX research. Instead of solely relying on ambitious, long-term AI roadmaps, we should prioritize using AI tools for immediate gains in our existing research workflows. For example, AI can assist in rapidly analyzing large volumes of user feedback on features like PIX transactions or loan applications, identifying common pain points. It can also help in generating diverse personas for card activation flows or insurance product design, saving time in initial ideation phases.\n\nResearchers should apply this by cautiously integrating AI-powered tools for tasks like sentiment analysis, qualitative data summarization, and even preliminary hypothesis generation. For instance, AI could quickly scan user forum discussions for recurring issues during onboarding. However, we must maintain critical oversight. The \"AI 2027\" report's potential inaccuracies serve as a strong reminder that AI outputs should always be validated by human judgment and deeper qualitative research. We should treat AI-generated insights as starting points, not definitive conclusions, especially when designing critical financial journeys like loan approvals or fraud detection, where accuracy and user trust are paramount."
+    },
     {
       "date": "2026-12-08",
       "title": "Is the way organisations think the next frontier of design?",
@@ -545,7 +605,7 @@
     },
     {
       "date": "2026-11-10",
-      "title": "Singapore Airlines elevates travel &amp; work with OpenAI technology",
+      "title": "Singapore Airlines elevates travel & work with OpenAI technology",
       "summary": "Discover how Singapore Airlines uses OpenAI models and API to enhance customer support, travel discovery, and employee productivity, doubling CSAT for its Kris chatbot.",
       "content": "Singapore Airlines is leveraging OpenAI's advanced AI models, particularly through their API, to significantly improve customer experience and internal operations. By integrating these models, they've enhanced their Kris chatbot, leading to a remarkable doubling of customer satisfaction scores, demonstrating AI's power in direct customer interaction. Beyond support, this technology is also being used to enrich travel discovery for customers and boost the productivity of their employees, showcasing a holistic approach to AI implementation that touches multiple facets of their business. For UX researchers, this highlights the immense potential of AI to drive measurable improvements in key CX metrics and streamline complex workflows, offering tangible benefits that can be applied across various user journeys.",
       "category": "Conversational AI in research",
