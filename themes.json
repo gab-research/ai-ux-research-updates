@@ -1,56 +1,56 @@
 {
   "month": "2026-12",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "themes": [
     {
       "name": "Agentic AI in research",
-      "count": 32,
-      "description": "Focuses on AI agents that can autonomously perform research tasks, make decisions, and interact with systems to achieve research objectives."
+      "count": 23,
+      "description": "Covers AI systems designed to act autonomously in research tasks, including planning, execution, and data collection."
     },
     {
       "name": "AI coding assistants",
-      "count": 27,
-      "description": "Covers AI tools that assist developers and researchers in writing, debugging, and understanding code."
-    },
-    {
-      "name": "AI summarization",
-      "count": 17,
-      "description": "Articles discussing the use of AI to condense large amounts of text, data, or research findings into concise summaries."
-    },
-    {
-      "name": "AI research tools",
-      "count": 16,
-      "description": "Encompasses articles about AI-powered tools designed to aid researchers in various aspects of their work, from data collection to analysis."
-    },
-    {
-      "name": "AI chatbot research",
-      "count": 15,
-      "description": "Explores the use of AI chatbots for research purposes, including user interaction, data gathering, and understanding conversational dynamics."
-    },
-    {
-      "name": "AI survey tools",
-      "count": 15,
-      "description": "Articles detailing AI applications for creating, distributing, and analyzing surveys, as well as generating insights from survey data."
-    },
-    {
-      "name": "AI workforce impact",
-      "count": 13,
-      "description": "Examines how AI is affecting jobs, employment, and the skills required in various industries, including research and design."
+      "count": 18,
+      "description": "Focuses on AI tools that help developers write, debug, and optimize code."
     },
     {
       "name": "AI for product management",
-      "count": 12,
-      "description": "Covers the application of AI in product discovery, strategy, roadmap planning, and managing the product lifecycle."
+      "count": 15,
+      "description": "Articles discussing how AI can assist product managers in areas like discovery, strategy, and roadmap planning."
     },
     {
-      "name": "AI sentiment feedback",
-      "count": 11,
-      "description": "Focuses on using AI to analyze and understand user sentiment, feedback, and opinions from various sources."
+      "name": "AI research tools",
+      "count": 15,
+      "description": "Encompasses a broad range of AI-powered platforms and software used to conduct research across various domains."
     },
     {
-      "name": "AI design research",
+      "name": "AI usability testing",
+      "count": 14,
+      "description": "Explores AI applications for automating and enhancing the process of testing user interfaces and product usability."
+    },
+    {
+      "name": "AI-powered data analysis",
+      "count": 13,
+      "description": "Articles detailing the use of AI to analyze large datasets, extract insights, and identify patterns."
+    },
+    {
+      "name": "Synthetic users",
+      "count": 13,
+      "description": "Discusses the creation and use of AI-generated personas or simulated users for research and testing."
+    },
+    {
+      "name": "AI summarization",
       "count": 11,
-      "description": "Articles that discuss how AI is being used to inform, augment, or automate aspects of the design research process."
+      "description": "Covers AI tools and techniques for condensing large amounts of text or data into concise summaries."
+    },
+    {
+      "name": "AI workforce impact",
+      "count": 11,
+      "description": "Examines how AI is affecting jobs, skills, and the overall labor market, including research and design roles."
+    },
+    {
+      "name": "AI for design & research",
+      "count": 10,
+      "description": "Articles focusing on AI applications specifically designed to aid designers and researchers in their creative and analytical processes."
     }
   ],
   "note": "Themes identified by analyzing articles from curated sources, Google News, HackerNews, and DEV.to this month."
