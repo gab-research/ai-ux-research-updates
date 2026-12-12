@@ -1,7 +1,7 @@
 {
   "title": "AI for UX Research",
   "subtitle": "Daily updates on AI applications improving UX research efficiency",
-  "lastUpdated": "2026-12-11T07:59:32.488Z",
+  "lastUpdated": "2026-12-12T01:25:11.054Z",
   "updates": [
     {
       "date": "2026-12-11",
@@ -14,6 +14,18 @@
         "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/"
       },
       "analysis": "This NeurIPS article highlights how foundational AI research translates into real-world applications. At Nubank, this aligns with our ongoing efforts to leverage AI for smarter product development and enhanced customer journeys. We should actively monitor trends discussed at NeurIPS to identify potential AI-powered enhancements for existing flows like PIX transactions, loan application processing, or even proactive fraud detection in our credit card system. Furthermore, understanding these advancements can inform the ethical considerations and practical implementation of AI within our research processes, ensuring we build user-centric solutions responsibly.\n\nTo practically apply this at Nubank, our UX research team should dedicate time for bi-weekly knowledge-sharing sessions focused on AI trends relevant to financial services and user experience. This could involve analyzing papers presented at conferences like NeurIPS, exploring how AI can augment qualitative data analysis (e.g., sentiment analysis on customer feedback for insurance products), or even developing AI-assisted prototypes for features like personalized onboarding journeys. It's crucial to remember that while AI can accelerate insights, human oversight remains critical; we must ensure AI tools augment, not replace, our understanding of user needs, especially when dealing with sensitive financial decisions or complex user challenges during card activation."
+    },
+    {
+      "date": "2026-12-11",
+      "title": "AI for UX: Getting Started with 6 Core Proficiencies",
+      "summary": "Frequent AI use doesn’t guarantee skilled use. Building these 6 proficiencies will help you get real value from AI in your UX work.",
+      "content": "The Nielsen Norman Group article, \"AI for UX: Getting Started with 6 Core Proficiencies,\" emphasizes that simply using AI tools is insufficient for extracting meaningful insights. True value arises from developing a set of six fundamental proficiencies that enable skilled application of AI in UX research. This is crucial for UX researchers as it allows them to move beyond superficial AI assistance and leverage its capabilities for deeper analysis, efficient data synthesis, and ultimately, more impactful design decisions. Practical implications include building a foundational understanding of AI's strengths and limitations, enabling researchers to identify appropriate use cases, effectively interpret AI-generated outputs, and integrate AI seamlessly into their existing research methodologies.",
+      "category": "AI research tools",
+      "source": {
+        "name": "Nielsen Norman Group",
+        "url": "https://www.nngroup.com/articles/ai-ux-getting-started/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication"
+      },
+      "analysis": "At Nubank, the NNG's framework for AI proficiencies directly addresses the need to mature our AI adoption within UX research. This aligns with our goal of continuously improving user experiences across products like PIX, personal loans, and card activation. Researchers can begin by identifying specific areas where AI can enhance our workflow, such as sentiment analysis of customer feedback on our insurance offerings or automating initial thematic coding of onboarding interview transcripts. Instead of just running queries, researchers should focus on understanding the AI's underlying logic to validate its findings and refine prompts for more nuanced results.\n\nTo implement this, we can establish internal workshops focused on developing these six core proficiencies. For example, when analyzing large datasets from user surveys about our digital account, a researcher could practice 'AI-assisted synthesis' by prompting an AI to identify recurring pain points and then critically evaluating those suggestions to ensure they reflect the lived experiences of our diverse customer base. Crucially, we must establish guardrails: AI outputs should always be treated as hypotheses, not definitive truths, requiring human oversight and validation, especially when informing critical product decisions related to credit risk for loans or security protocols for PIX. Transparency about AI usage in research reports should also be prioritized."
     },
     {
       "date": "2026-12-09",
@@ -521,21 +533,9 @@
     },
     {
       "date": "2026-11-12",
-      "title": "Supporting research on AI and children’s safety",
-      "summary": "OpenAI commits $2 million to research on AI and children’s safety. The work supports shared tools to measure risks and opportunities for young people.",
-      "content": "OpenAI's significant $2 million investment in AI and children's safety research signals a growing industry commitment to understanding the complex interplay between AI technologies and young users. This initiative aims to develop shared frameworks and tools for rigorously assessing both the potential dangers and beneficial applications of AI for children. For UX researchers, this is crucial as it highlights the increasing need to prioritize safety, ethical considerations, and user well-being, especially when designing products and services that might be accessed or influenced by younger demographics. The practical implication is a push towards more robust testing methodologies and a deeper understanding of how AI features might impact children's development, privacy, and overall online experience.",
-      "category": "AI research tools",
-      "source": {
-        "name": "OpenAI Blog",
-        "url": "https://openai.com/index/children-first-declaration"
-      },
-      "analysis": "This OpenAI initiative directly aligns with Nubank's commitment to user safety and ethical product development, particularly as we expand our offerings and user base. Researchers should actively monitor and integrate findings from this field into our work, especially when exploring AI-powered features for customer support, personalization, or even fraud detection that could inadvertently affect younger users or those with limited digital literacy. For example, when designing new onboarding flows or refining PIX transaction experiences, we should consider how AI recommendations or security measures might be perceived or misused by minors, incorporating age-appropriateness and safety checks into our usability studies and heuristic evaluations.\n\nTo apply this at Nubank, researchers should proactively seek out and contribute to discussions around AI ethics and child safety within the UX community. This could involve participating in industry forums, reviewing relevant academic literature, and even initiating internal workshops to educate teams on best practices. When conducting research on features that could be accessed by or impact a broad audience, including potential younger users (even indirectly, such as through parental accounts or family-oriented financial education tools), researchers should incorporate specific probes and scenarios to evaluate potential risks to minors. This might include questions about data privacy, exposure to inappropriate content, or understanding of financial concepts facilitated by AI, ensuring that our innovations in areas like credit card activation or loan applications uphold the highest standards of safety and responsibility."
-    },
-    {
-      "date": "2026-11-12",
       "title": "Microsoft Research Focus – Edition #98",
       "summary": "What's new in research at Microsoft? Host Anson Ho explores the latest, including AI-powered universal translation, a breakthrough in a 31-year-old mathematics challenge, and advances making AI coding agents faster and more efficient. The post Microsoft Research Focus – Editio...",
-      "content": "Microsoft Research's latest update highlights significant advancements in AI that directly impact user experience.  The focus on AI-powered universal translation could revolutionize how Nubank gathers insights from its diverse Brazilian user base, breaking down language barriers in qualitative research.  Furthermore, improvements in AI coding agents mean faster development cycles for research tools and potentially more sophisticated analysis of user behavior data.  These developments underscore the growing importance of AI in understanding and serving users more effectively, promising to streamline research processes and uncover deeper user needs.",
+      "content": "What's new in research at Microsoft? Host Anson Ho explores the latest, including AI-powered universal translation, a breakthrough in a 31-year-old mathematics challenge, and advances making AI coding agents faster and more efficient. The post Microsoft Research Focus – Edition #98 appeared first on Microsoft Research.",
       "category": "AI summarization",
       "source": {
         "name": "Microsoft Research",

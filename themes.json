@@ -1,56 +1,56 @@
 {
   "month": "2026-12",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "themes": [
     {
-      "name": "AI coding assistants",
-      "count": 28,
-      "description": "Articles discussing AI tools and systems that aid in writing, debugging, and understanding code."
+      "name": "Agentic AI in research",
+      "count": 75,
+      "description": "Covers AI systems designed to act autonomously in research tasks, including decision-making and task execution."
     },
     {
-      "name": "Agentic AI in research",
-      "count": 26,
-      "description": "Content focusing on AI agents that can autonomously perform research tasks or make decisions."
+      "name": "AI coding assistants",
+      "count": 47,
+      "description": "Focuses on AI tools that aid developers in writing, debugging, and optimizing code."
     },
     {
       "name": "AI research tools",
-      "count": 21,
-      "description": "Articles covering a broad range of AI-powered tools designed to assist in various research processes."
+      "count": 45,
+      "description": "Encompasses a broad range of AI-powered platforms and software designed to support various research activities."
     },
     {
       "name": "AI usability testing",
-      "count": 8,
-      "description": "Discussions around AI applications for automating or enhancing usability testing and evaluation."
+      "count": 15,
+      "description": "Discusses AI applications for automating or enhancing the process of testing product usability and identifying friction points."
+    },
+    {
+      "name": "AI summarization",
+      "count": 12,
+      "description": "Covers AI tools and techniques used to condense large amounts of text or data into concise summaries and key insights."
+    },
+    {
+      "name": "AI for product management",
+      "count": 10,
+      "description": "Explores how AI can be integrated into product management workflows, from ideation to feature development and strategy."
     },
     {
       "name": "AI design research",
-      "count": 7,
-      "description": "Articles that explore how AI is integrated into the design process for research and development."
+      "count": 10,
+      "description": "Focuses on the application of AI in understanding user needs and informing design decisions through research."
     },
     {
-      "name": "AI qualitative research",
-      "count": 7,
-      "description": "Content related to AI's role in qualitative data analysis, interviews, and thematic insights."
+      "name": "AI for design & research",
+      "count": 9,
+      "description": "Covers AI tools and methodologies specifically applied to enhance user experience research and design processes."
     },
     {
-      "name": "AI sentiment feedback",
-      "count": 7,
-      "description": "Articles focusing on AI's ability to analyze and understand user sentiment and feedback."
+      "name": "AI sentiment & feedback analysis",
+      "count": 8,
+      "description": "Includes AI approaches for analyzing user feedback, reviews, and social media to gauge sentiment and identify trends."
     },
     {
       "name": "AI recruitment research",
-      "count": 18,
-      "description": "Content examining the impact of AI on hiring processes, job markets, and recruitment research."
-    },
-    {
-      "name": "AI testing automation",
-      "count": 15,
-      "description": "Articles discussing the use of AI to automate testing processes across various domains."
-    },
-    {
-      "name": "AI customer insights",
-      "count": 6,
-      "description": "Focuses on AI's application in gathering and analyzing insights about customer behavior and preferences."
+      "count": 12,
+      "description": "Focuses on AI's role in analyzing and reshaping the recruitment process, including job market impact and candidate sourcing."
     }
   ],
   "note": "Themes identified by analyzing articles from curated sources, Google News, HackerNews, and DEV.to this month."
