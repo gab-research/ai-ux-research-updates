@@ -4,53 +4,53 @@
   "themes": [
     {
       "name": "Agentic AI in research",
-      "count": 75,
-      "description": "Covers AI systems designed to act autonomously in research tasks, including decision-making and task execution."
+      "count": 41,
+      "description": "Focuses on AI agents that can autonomously perform research tasks, manage workflows, and make decisions within research processes."
     },
     {
       "name": "AI coding assistants",
-      "count": 47,
-      "description": "Focuses on AI tools that aid developers in writing, debugging, and optimizing code."
+      "count": 26,
+      "description": "Covers AI tools that assist developers in writing, debugging, and understanding code, often integrated into IDEs or development platforms."
     },
     {
-      "name": "AI research tools",
-      "count": 45,
-      "description": "Encompasses a broad range of AI-powered platforms and software designed to support various research activities."
+      "name": "AI for research tools",
+      "count": 25,
+      "description": "Highlights various AI-powered tools and platforms designed to enhance the efficiency and effectiveness of research activities."
     },
     {
-      "name": "AI usability testing",
-      "count": 15,
-      "description": "Discusses AI applications for automating or enhancing the process of testing product usability and identifying friction points."
+      "name": "Synthetic users",
+      "count": 20,
+      "description": "Explores the use of AI-generated personas or simulated users for testing, research, or design validation."
     },
     {
       "name": "AI summarization",
-      "count": 12,
-      "description": "Covers AI tools and techniques used to condense large amounts of text or data into concise summaries and key insights."
+      "count": 18,
+      "description": "Focuses on AI capabilities to condense large amounts of text, data, or conversations into concise summaries and key insights."
     },
     {
-      "name": "AI for product management",
-      "count": 10,
-      "description": "Explores how AI can be integrated into product management workflows, from ideation to feature development and strategy."
+      "name": "AI chatbot research",
+      "count": 17,
+      "description": "Examines studies and discussions around the use, impact, and research implications of AI-powered chatbots."
     },
     {
-      "name": "AI design research",
-      "count": 10,
-      "description": "Focuses on the application of AI in understanding user needs and informing design decisions through research."
+      "name": "AI for design research",
+      "count": 15,
+      "description": "Investigates how AI is applied to various stages of the design process, from ideation to user interface generation and testing."
     },
     {
-      "name": "AI for design & research",
-      "count": 9,
-      "description": "Covers AI tools and methodologies specifically applied to enhance user experience research and design processes."
+      "name": "AI for product research",
+      "count": 15,
+      "description": "Covers AI applications in understanding market needs, analyzing product performance, and informing product development."
     },
     {
-      "name": "AI sentiment & feedback analysis",
-      "count": 8,
-      "description": "Includes AI approaches for analyzing user feedback, reviews, and social media to gauge sentiment and identify trends."
+      "name": "AI survey tools",
+      "count": 15,
+      "description": "Details AI functionalities that enhance the creation, distribution, analysis, and optimization of surveys."
     },
     {
-      "name": "AI recruitment research",
-      "count": 12,
-      "description": "Focuses on AI's role in analyzing and reshaping the recruitment process, including job market impact and candidate sourcing."
+      "name": "AI research platform",
+      "count": 14,
+      "description": "Discusses integrated platforms and environments that leverage AI for conducting, managing, and scaling research initiatives."
     }
   ],
   "note": "Themes identified by analyzing articles from curated sources, Google News, HackerNews, and DEV.to this month."
