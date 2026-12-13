@@ -1,56 +1,56 @@
 {
   "month": "2026-12",
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "themes": [
     {
       "name": "Agentic AI in research",
-      "count": 41,
-      "description": "Focuses on AI agents that can autonomously perform research tasks, manage workflows, and make decisions within research processes."
+      "count": 18,
+      "description": "Articles discussing AI agents that can perform research tasks autonomously, from analysis to data generation."
     },
     {
       "name": "AI coding assistants",
-      "count": 26,
-      "description": "Covers AI tools that assist developers in writing, debugging, and understanding code, often integrated into IDEs or development platforms."
+      "count": 16,
+      "description": "Focuses on AI tools that assist in writing, debugging, and understanding code, often for UX or research purposes."
     },
     {
-      "name": "AI for research tools",
-      "count": 25,
-      "description": "Highlights various AI-powered tools and platforms designed to enhance the efficiency and effectiveness of research activities."
+      "name": "AI research tools",
+      "count": 15,
+      "description": "Covers a broad range of AI-powered tools designed to support various research activities, from data analysis to literature discovery."
     },
     {
-      "name": "Synthetic users",
-      "count": 20,
-      "description": "Explores the use of AI-generated personas or simulated users for testing, research, or design validation."
+      "name": "AI design research",
+      "count": 14,
+      "description": "Articles related to AI applications in the design process, including wireframing, UI editing, and design system integration."
     },
     {
       "name": "AI summarization",
-      "count": 18,
-      "description": "Focuses on AI capabilities to condense large amounts of text, data, or conversations into concise summaries and key insights."
+      "count": 13,
+      "description": "Content detailing AI's ability to condense large amounts of text, such as research papers, interviews, or financial reports, into concise summaries."
     },
     {
-      "name": "AI chatbot research",
-      "count": 17,
-      "description": "Examines studies and discussions around the use, impact, and research implications of AI-powered chatbots."
+      "name": "AI workforce impact",
+      "count": 13,
+      "description": "Articles examining how AI is affecting jobs, recruitment, and the skills required in the modern workforce."
     },
     {
-      "name": "AI for design research",
-      "count": 15,
-      "description": "Investigates how AI is applied to various stages of the design process, from ideation to user interface generation and testing."
+      "name": "Synthetic users",
+      "count": 11,
+      "description": "Explores the creation and use of AI-generated personas or users for testing, research, or analysis."
     },
     {
-      "name": "AI for product research",
-      "count": 15,
-      "description": "Covers AI applications in understanding market needs, analyzing product performance, and informing product development."
+      "name": "AI testing automation",
+      "count": 10,
+      "description": "Focuses on AI tools and techniques used to automate software testing, quality assurance, and validation processes."
     },
     {
-      "name": "AI survey tools",
-      "count": 15,
-      "description": "Details AI functionalities that enhance the creation, distribution, analysis, and optimization of surveys."
+      "name": "AI recruitment research",
+      "count": 10,
+      "description": "Articles discussing the use of AI in the hiring process, including candidate screening, job market analysis, and bias detection."
     },
     {
-      "name": "AI research platform",
-      "count": 14,
-      "description": "Discusses integrated platforms and environments that leverage AI for conducting, managing, and scaling research initiatives."
+      "name": "AI customer insights",
+      "count": 9,
+      "description": "Covers AI applications in understanding customer behavior, preferences, and feedback to improve products and services."
     }
   ],
   "note": "Themes identified by analyzing articles from curated sources, Google News, HackerNews, and DEV.to this month."
