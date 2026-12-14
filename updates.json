@@ -1,7 +1,7 @@
 {
   "title": "AI for UX Research",
   "subtitle": "Daily updates on AI applications improving UX research efficiency",
-  "lastUpdated": "2026-12-13T13:02:17.399Z",
+  "lastUpdated": "2026-12-14T06:17:12.496Z",
   "updates": [
     {
       "date": "2026-12-13",
@@ -530,18 +530,6 @@
         "url": "https://openai.com/index/our-new-blog-for-science"
       },
       "analysis": "This new OpenAI blog directly informs our approach to leveraging AI within Nubank's UX research. It suggests exploring AI-driven tools for analyzing qualitative feedback from customer support interactions regarding PIX transactions or loan application processes, and for identifying emerging user needs during onboarding. Researchers should proactively investigate AI platforms that can assist in synthesizing large volumes of user interview transcripts, survey responses, and in-app behavior data to uncover patterns previously hidden in manual analysis. This could significantly speed up the discovery phase for features related to insurance claims or new card activation flows.\n\nWhile exciting, it's crucial to establish clear guardrails. We must prioritize ethical considerations, ensuring AI tools used for data analysis are transparent and unbiased, especially when informing decisions about credit products or financial planning features. Our focus should be on AI as an augmentation, not a replacement, for human empathy and critical thinking. Researchers must remain vigilant about data privacy and security, particularly when dealing with sensitive financial information related to any Nubank product. The blog encourages experimentation with advanced AI techniques, but this should be done within controlled environments and with a clear understanding of the AI's limitations and potential for misinterpretation, especially when applied to nuanced user journeys like adapting to new app functionalities."
-    },
-    {
-      "date": "2026-11-13",
-      "title": "Research-In-The-Loop: How UXR Adapts to Development at AI Speed",
-      "summary": "As AI speeds up development, it can be a challenge for research to adapt. Research can define what each release must measure and what it can help teams discover.",
-      "content": "The Nielsen Norman Group article \"Research-In-The-Loop\" highlights the critical need for UX research to accelerate its pace to keep up with rapid AI-driven development cycles. It posits that research should proactively define key metrics and discovery goals for each AI-powered release. This ensures that user understanding remains central amidst fast-paced innovation, preventing teams from building solutions without validated user needs. By integrating research directly into the development loop, teams can iterate more effectively and deliver truly valuable AI-enhanced experiences to users.",
-      "category": "AI coding assistants",
-      "source": {
-        "name": "Nielsen Norman Group",
-        "url": "https://www.nngroup.com/articles/research-in-the-loop/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication"
-      },
-      "analysis": "At Nubank, the 'Research-In-The-Loop' concept is highly relevant for our AI-powered features across products like PIX, loan applications, and card activation. Researchers should proactively collaborate with product and engineering teams early in the AI development lifecycle, defining critical user journey metrics for new AI features. For example, when developing AI for personalized loan offers, research would define key metrics like application completion rates, user trust in the offer, and perceived fairness. This approach moves research from a post-development validation phase to an integral part of defining *what* success looks like for AI-driven innovations.\n\nTo apply this, researchers need to be embedded in cross-functional AI teams and shift from traditional, slower research methods to more agile approaches. This might involve employing rapid prototyping, automated usability testing analysis (leveraging AI itself where appropriate), and continuous user feedback loops. For instance, during onboarding or card activation flows enhanced by AI, researchers could conduct quick, focused sessions to validate AI-driven personalization or anomaly detection, providing near real-time feedback.  Guardrails are crucial: while speed is essential, we must not compromise on the rigor of qualitative insights or ethical considerations. Researchers must ensure that AI development remains user-centric and inclusive, particularly for our diverse Brazilian user base, and that the \"loop\" prioritizes genuine user understanding over mere speed."
     }
   ]
 }
