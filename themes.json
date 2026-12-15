@@ -1,56 +1,56 @@
 {
   "month": "2026-12",
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "themes": [
     {
-      "name": "Agentic AI in research",
-      "count": 41,
-      "description": "Articles discussing AI agents performing research tasks autonomously or semi-autonomously."
+      "name": "Agentic AI research",
+      "count": 30,
+      "description": "Focuses on AI agents that can autonomously perform research tasks, make decisions, and interact with systems."
     },
     {
       "name": "AI coding assistants",
-      "count": 37,
-      "description": "Content focused on AI tools that help developers write, debug, or refactor code."
-    },
-    {
-      "name": "AI research tools",
-      "count": 30,
-      "description": "Articles about specific AI-powered platforms, software, or tools used in the research process."
-    },
-    {
-      "name": "AI summarization",
       "count": 19,
-      "description": "Focuses on AI's ability to condense large amounts of text into concise summaries, including research findings and call transcripts."
+      "description": "Covers AI tools that help developers write, review, and debug code, often generating code snippets or suggesting improvements."
     },
     {
-      "name": "AI tool evaluation",
+      "name": "AI survey tools",
       "count": 17,
-      "description": "Articles comparing, reviewing, or testing the performance and capabilities of various AI tools."
+      "description": "Includes AI applications for designing, distributing, and analyzing surveys, or AI-powered insights derived from survey data."
     },
     {
-      "name": "AI recruitment research",
-      "count": 16,
-      "description": "Content related to AI's impact on the job market, hiring processes, and skills development."
-    },
-    {
-      "name": "AI for design & research",
+      "name": "AI research platform",
       "count": 15,
-      "description": "Articles exploring how AI is being integrated into the design process and user research methodologies."
+      "description": "Articles discussing platforms or integrated systems that leverage AI for various research functionalities and workflows."
+    },
+    {
+      "name": "AI summarization insights",
+      "count": 10,
+      "description": "Articles detailing AI's ability to condense large amounts of text or data into concise summaries and extract key insights."
     },
     {
       "name": "AI chatbot research",
-      "count": 15,
-      "description": "Studies and discussions on the use, impact, and safety of AI chatbots in various contexts."
+      "count": 13,
+      "description": "Examines the use of AI chatbots in research, including user interaction studies, their impact on user behavior, and their limitations."
     },
     {
       "name": "Synthetic users",
       "count": 13,
-      "description": "Content discussing the creation and use of artificial personas or simulated users for testing or research."
+      "description": "Covers the creation and use of artificial or synthetic user representations for testing, research, or simulation purposes."
     },
     {
-      "name": "AI survey tools",
-      "count": 13,
-      "description": "Articles focused on AI-powered tools and platforms for creating, distributing, and analyzing surveys."
+      "name": "AI design research",
+      "count": 12,
+      "description": "Explores how AI is integrated into the design process, assisting with UI/UX elements, prototyping, and design exploration."
+    },
+    {
+      "name": "AI qualitative research",
+      "count": 9,
+      "description": "Focuses on AI applications in gathering and analyzing qualitative data, such as interviews and open-ended feedback."
+    },
+    {
+      "name": "AI product research",
+      "count": 9,
+      "description": "Discusses AI's role in understanding product performance, market fit, and user needs through various research methodologies."
     }
   ],
   "note": "Themes identified by analyzing articles from curated sources, Google News, HackerNews, and DEV.to this month."
