@@ -3,54 +3,54 @@
   "updated": "2026-12-16",
   "themes": [
     {
-      "name": "Agentic AI research",
-      "count": 58,
-      "description": "Articles discussing AI agents performing research tasks, interacting with systems, or automating research workflows."
+      "name": "AI research tools",
+      "count": 55,
+      "description": "New AI tool launches, reviews, and platforms built for research workflows."
+    },
+    {
+      "name": "Survey optimization",
+      "count": 37,
+      "description": "AI tools for designing better surveys, reducing bias, and analyzing responses."
+    },
+    {
+      "name": "Conversational AI in research",
+      "count": 33,
+      "description": "Chatbots, virtual assistants, and voice AI in research contexts."
     },
     {
       "name": "AI coding assistants",
       "count": 31,
-      "description": "Content focused on AI tools that help developers write, debug, or review code."
+      "description": "Copilot, Claude Code, Cursor, and other AI tools for code generation and development."
     },
     {
-      "name": "AI usability testing",
-      "count": 13,
-      "description": "Articles about using AI to automate, enhance, or analyze usability testing processes and results."
+      "name": "AI workforce impact",
+      "count": 20,
+      "description": "AI replacing roles, future of work, skills gap, reskilling, and organizational change."
     },
     {
-      "name": "AI summarization insights",
-      "count": 13,
-      "description": "Research and tools leveraging AI to condense large amounts of text or data into actionable summaries."
+      "name": "Agentic AI in research",
+      "count": 18,
+      "description": "Autonomous AI agents running research tasks, multi-agent frameworks, and orchestration."
     },
     {
-      "name": "AI research tools broad",
-      "count": 12,
-      "description": "Broad discussions and overviews of various AI tools and their applications in research contexts."
+      "name": "AI-powered data analysis",
+      "count": 15,
+      "description": "Automated data analysis, clustering, segmentation, and pattern detection."
     },
     {
-      "name": "AI recruitment research",
-      "count": 16,
-      "description": "Studies and discussions on how AI impacts job markets, hiring processes, and employment trends."
+      "name": "AI summarization",
+      "count": 15,
+      "description": "Automated transcript summaries, theme extraction, and affinity mapping."
     },
     {
-      "name": "AI sentiment feedback",
-      "count": 9,
-      "description": "Content related to AI's role in analyzing and understanding user sentiment and feedback."
+      "name": "AI for product management",
+      "count": 8,
+      "description": "AI in product decisions, discovery, prioritization, and roadmapping."
     },
     {
-      "name": "AI chatbot research",
-      "count": 17,
-      "description": "Articles focusing on the use, impact, and research surrounding AI-powered chatbots."
-    },
-    {
-      "name": "AI design research",
-      "count": 13,
-      "description": "Discussions on how AI is applied to the design process, from ideation to implementation."
-    },
-    {
-      "name": "AI qualitative research",
-      "count": 10,
-      "description": "Content pertaining to AI's application in gathering and analyzing qualitative data, such as interviews."
+      "name": "AI tool evaluation",
+      "count": 8,
+      "description": "Comparing, benchmarking, and selecting AI tools and LLMs for specific use cases."
     }
   ],
   "note": "Themes identified by analyzing articles from curated sources, Google News, HackerNews, and DEV.to this month."
