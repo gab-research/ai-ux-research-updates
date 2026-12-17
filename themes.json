@@ -3,54 +3,54 @@
   "updated": "2026-12-17",
   "themes": [
     {
-      "name": "Agentic AI in research",
-      "count": 49,
-      "description": "Articles discussing AI agents designed to perform research tasks, interact with systems, and conduct complex analyses autonomously."
+      "name": "Agentic AI research",
+      "count": 78,
+      "description": "Articles discussing AI agents that can perform autonomous research tasks, explore data, and interact with systems to achieve research goals."
     },
     {
       "name": "AI coding assistants",
-      "count": 26,
-      "description": "Content focusing on AI tools that help developers write, debug, and refactor code."
+      "count": 25,
+      "description": "Content focusing on AI tools that help developers write, debug, and review code, often highlighting their impact on the development lifecycle."
     },
     {
-      "name": "AI for design & research",
-      "count": 24,
-      "description": "Articles exploring AI's application in the creative and strategic aspects of design and user research processes."
+      "name": "AI summarization",
+      "count": 21,
+      "description": "Articles about AI's capability to condense large amounts of text, data, or conversations into concise summaries for easier comprehension."
     },
     {
-      "name": "AI-powered data analysis",
-      "count": 20,
-      "description": "Content related to using AI for analyzing large datasets, identifying patterns, and extracting insights."
+      "name": "AI research tools broad",
+      "count": 21,
+      "description": "General discussions about a wide range of AI tools and platforms being developed or used for research purposes across various domains."
+    },
+    {
+      "name": "AI usability testing",
+      "count": 10,
+      "description": "Focuses on AI applications in testing the usability of products and interfaces, identifying friction points and user experience issues."
     },
     {
       "name": "AI chatbot research",
-      "count": 18,
-      "description": "Studies and discussions on the use, impact, and user experiences with AI-powered conversational agents."
+      "count": 23,
+      "description": "Research and studies examining the behavior, impact, and ethical considerations of AI chatbots, particularly in user interaction and mental health."
     },
     {
-      "name": "AI workforce impact",
-      "count": 18,
-      "description": "Research and analysis on how AI is affecting employment, job roles, and the overall labor market."
+      "name": "AI recruitment research",
+      "count": 23,
+      "description": "Articles investigating the influence of AI on the job market, hiring processes, and the impact on various employment sectors and roles."
     },
     {
-      "name": "AI research tools",
-      "count": 13,
-      "description": "Articles about specific AI tools and platforms designed to assist in conducting research, from data gathering to analysis."
+      "name": "AI design research",
+      "count": 12,
+      "description": "Content exploring how AI is integrated into the design process, from generating initial concepts to creating UI elements and refining product aesthetics."
     },
     {
-      "name": "AI tool evaluation",
-      "count": 11,
-      "description": "Content focused on assessing the effectiveness, limitations, and performance of various AI tools."
+      "name": "AI qualitative research",
+      "count": 8,
+      "description": "Discussions on AI's application in qualitative research methods, such as analyzing interviews, open-ended feedback, and unstructured data."
     },
     {
-      "name": "Generative AI design",
-      "count": 11,
-      "description": "Discussions on AI's role in generating design assets, prototypes, and creative content."
-    },
-    {
-      "name": "Sentiment & feedback analysis",
-      "count": 10,
-      "description": "Articles covering the use of AI to analyze user sentiment, opinions, and feedback from various sources."
+      "name": "Synthetic users",
+      "count": 17,
+      "description": "Explores the creation and use of AI-generated personas, audiences, or content that mimics human behavior or characteristics."
     }
   ],
   "note": "Themes identified by analyzing articles from curated sources, Google News, HackerNews, and DEV.to this month."
