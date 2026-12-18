@@ -1,8 +1,32 @@
 {
   "title": "AI for UX Research",
   "subtitle": "Daily updates on AI applications improving UX research efficiency",
-  "lastUpdated": "2026-12-18T14:52:19.864Z",
+  "lastUpdated": "2026-12-18T20:26:52.392Z",
   "updates": [
+    {
+      "date": "2026-12-18",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "content": "Google's \"2026 year in review\" highlights significant advancements in AI, particularly focusing on the rise of \"agentic\" systems capable of independent action and complex problem-solving. This shift is crucial for UX researchers as it signifies a move towards more personalized and proactive user experiences, where AI agents can anticipate needs and facilitate tasks across various platforms.  For us, this means exploring how these agents can streamline user journeys within Nubank products like PIX transfers or loan applications, offering intelligent guidance and support that goes beyond current reactive interfaces.",
+      "category": "General AI in research",
+      "source": {
+        "name": "Google AI Blog",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+      },
+      "analysis": "At Nubank, this AI progress can be integrated into our research workflow by exploring how agentic AI can enhance user onboarding and support. For example, imagine an AI agent proactively guiding a new user through card activation, answering potential questions before they even arise, or helping a customer navigate complex insurance policy details. Researchers should focus on understanding user expectations for such agents, identifying pain points they can address, and designing intuitive interaction models for these advanced AI assistants.  This could involve usability testing of prototype agent interactions for flows like loan applications or investment management.\n\nWhen applying these concepts, it's crucial to establish clear guardrails. We must prioritize data privacy and security, ensuring user data is handled responsibly and transparently, especially within sensitive financial contexts like PIX or loan approvals.  Furthermore, we need to ensure these AI agents enhance, rather than replace, human empathy and judgment, particularly in complex or emotionally charged situations, such as resolving disputes or providing financial advice. Our goal should be to augment the user experience with intelligent assistance, not to create opaque or frustrating automated systems."
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "content": "This OpenAI blog post highlights a critical emerging area in AI-assisted research: understanding and measuring human oversight when AI tools like Codex are used in the research process itself. The core idea is that even as AI helps generate ideas or design experiments, human researchers must remain actively engaged to validate the AI's outputs and ensure research integrity. This is paramount for UX researchers because it directly impacts the trustworthiness and efficacy of the insights we gather. Practically, this means developing methods to systematically assess how well researchers can detect and correct AI-driven suggestions, ensuring our findings, whether for improving PIX transfers or designing new loan application flows, are grounded in human judgment and not solely AI output.",
+      "category": "AI for design & research",
+      "source": {
+        "name": "OpenAI Blog",
+        "url": "https://openai.com/index/human-oversight-of-ai-research"
+      },
+      "analysis": "At Nubank, this concept of measuring human oversight is directly applicable to our ongoing integration of AI tools within UX research. When researchers use AI assistants to brainstorm hypotheses for onboarding flows or to draft initial interview scripts for card activation, we should implement a structured process for review. This could involve a \"two-stage review\" where the initial AI-generated output is clearly flagged, and a human researcher is then tasked with critically evaluating its relevance, accuracy, and potential biases before it's finalized or used in user testing. This isn't about replacing human expertise, but rather about building a robust system to leverage AI efficiently while maintaining research quality.\n\nTo implement this, we can develop simple checklists or feedback forms for researchers to document their level of intervention and confidence in AI-generated research components. For example, if an AI suggests a specific pain point for users of our insurance products, the researcher should explicitly note how they verified this suggestion. Guardrails include acknowledging that AI is a tool, not a sole arbiter of truth; biases present in the AI's training data can inadvertently influence research. Therefore, continuous training for researchers on AI limitations and critical evaluation skills is essential, ensuring that while we explore AI for efficiency in areas like loan pre-approval research, our fundamental commitment to user-centricity and data integrity remains unwavering."
+    },
     {
       "date": "2026-12-17",
       "title": "The Accessibility Debt Of Vibe Coding",

@@ -3,54 +3,54 @@
   "updated": "2026-12-18",
   "themes": [
     {
-      "name": "AI research tools",
-      "count": 75,
-      "description": "New AI tool launches, reviews, and platforms built for research workflows."
-    },
-    {
-      "name": "Conversational AI in research",
-      "count": 45,
-      "description": "Chatbots, virtual assistants, and voice AI in research contexts."
-    },
-    {
-      "name": "Survey optimization",
-      "count": 42,
-      "description": "AI tools for designing better surveys, reducing bias, and analyzing responses."
-    },
-    {
       "name": "Agentic AI in research",
-      "count": 27,
-      "description": "Autonomous AI agents running research tasks, multi-agent frameworks, and orchestration."
+      "count": 53,
+      "description": "Articles discussing AI agents that can autonomously perform research tasks, gather information, or act on behalf of users."
+    },
+    {
+      "name": "AI chatbot research",
+      "count": 29,
+      "description": "Content focusing on studies, user experiences, and research related to AI chatbots, including their impact and limitations."
+    },
+    {
+      "name": "AI research tools",
+      "count": 24,
+      "description": "Articles highlighting specific AI tools and platforms designed to assist in various research activities."
+    },
+    {
+      "name": "Synthetic users",
+      "count": 20,
+      "description": "Discussions around AI-generated content or personas that simulate human users for testing or research purposes."
     },
     {
       "name": "AI coding assistants",
-      "count": 24,
-      "description": "Copilot, Claude Code, Cursor, and other AI tools for code generation and development."
+      "count": 19,
+      "description": "Articles about AI tools that aid in writing, debugging, and reviewing code."
     },
     {
-      "name": "AI-powered data analysis",
-      "count": 22,
-      "description": "Automated data analysis, clustering, segmentation, and pattern detection."
+      "name": "AI usability testing",
+      "count": 11,
+      "description": "Content related to using AI to automate or enhance usability testing processes for products and interfaces."
     },
     {
-      "name": "AI workforce impact",
-      "count": 22,
-      "description": "AI replacing roles, future of work, skills gap, reskilling, and organizational change."
+      "name": "AI design research",
+      "count": 11,
+      "description": "Articles that explore how AI is being applied to the design process, including UI/UX design and product development."
+    },
+    {
+      "name": "AI recruitment research",
+      "count": 20,
+      "description": "Research and studies examining the impact of AI on hiring processes, job markets, and workforce dynamics."
+    },
+    {
+      "name": "AI sentiment feedback",
+      "count": 12,
+      "description": "Content focused on using AI to analyze and understand user sentiment and feedback from various sources."
     },
     {
       "name": "AI tool evaluation",
       "count": 12,
-      "description": "Comparing, benchmarking, and selecting AI tools and LLMs for specific use cases."
-    },
-    {
-      "name": "AI content generation",
-      "count": 10,
-      "description": "AI writing, report generation, UX copy, and content creation."
-    },
-    {
-      "name": "AI for product management",
-      "count": 9,
-      "description": "AI in product decisions, discovery, prioritization, and roadmapping."
+      "description": "Articles that review, compare, or assess the effectiveness and limitations of various AI tools."
     }
   ],
   "note": "Themes identified by analyzing articles from curated sources, Google News, HackerNews, and DEV.to this month."
