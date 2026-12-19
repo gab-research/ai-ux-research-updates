@@ -3,54 +3,54 @@
   "updated": "2026-12-19",
   "themes": [
     {
-      "name": "Agentic AI in research",
-      "count": 76,
-      "description": "Focuses on AI agents that can autonomously perform research tasks, make decisions, and interact with systems in a research context."
-    },
-    {
-      "name": "AI research tools",
-      "count": 56,
-      "description": "Covers the development, evaluation, and application of AI-powered tools specifically designed for various research activities."
+      "name": "Agentic AI research",
+      "count": 95,
+      "description": "Focuses on AI agents that can autonomously perform research tasks, including planning, execution, and self-correction."
     },
     {
       "name": "AI coding assistants",
-      "count": 35,
-      "description": "Explores AI tools that assist developers in writing, debugging, and understanding code, including their impact and limitations."
+      "count": 28,
+      "description": "Covers AI tools that help developers write, review, and debug code, often acting as pair programmers."
+    },
+    {
+      "name": "AI research tools comparison",
+      "count": 22,
+      "description": "Articles that compare, review, or rank various AI tools for research purposes."
     },
     {
       "name": "AI chatbot research",
-      "count": 35,
-      "description": "Investigates the use, impact, and research surrounding AI chatbots for various applications, including user interaction and information retrieval."
+      "count": 20,
+      "description": "Examines the use, impact, safety, and research surrounding AI-powered chatbots and conversational agents."
+    },
+    {
+      "name": "AI research platform",
+      "count": 20,
+      "description": "Features AI platforms designed to facilitate or enhance research activities, often by integrating various tools and data."
     },
     {
       "name": "AI workforce impact",
-      "count": 31,
-      "description": "Examines how AI is affecting jobs, employment, and the skills required in the workforce, including studies and predictions."
-    },
-    {
-      "name": "Synthetic users",
-      "count": 28,
-      "description": "Discusses the creation and use of artificial user representations or generated content that mimics human interaction for testing or research."
-    },
-    {
-      "name": "AI for design & research",
-      "count": 23,
-      "description": "Covers the application of AI in assisting with the design process and enhancing user research methodologies."
-    },
-    {
-      "name": "AI product research",
-      "count": 21,
-      "description": "Focuses on how AI is used to research, develop, and improve products, including market analysis and feature prioritization."
-    },
-    {
-      "name": "AI tool evaluation",
-      "count": 21,
-      "description": "Covers the critical assessment, comparison, and benchmarking of various AI tools and platforms."
+      "count": 19,
+      "description": "Investigates how AI is affecting jobs, skills, hiring, and the overall labor market."
     },
     {
       "name": "AI usability testing",
-      "count": 15,
-      "description": "Explores the use of AI in automating or enhancing the process of testing the usability of products and interfaces."
+      "count": 10,
+      "description": "Details the application of AI in conducting and automating usability tests for products and services."
+    },
+    {
+      "name": "Synthetic users",
+      "count": 18,
+      "description": "Explores the creation and use of AI-generated users for testing, simulation, and research purposes."
+    },
+    {
+      "name": "AI survey tools",
+      "count": 18,
+      "description": "Covers AI applications designed to enhance or automate the process of creating, distributing, and analyzing surveys."
+    },
+    {
+      "name": "AI for product research",
+      "count": 14,
+      "description": "Focuses on AI tools and techniques used to gather insights, identify trends, and inform product development."
     }
   ],
   "note": "Themes identified by analyzing articles from curated sources, Google News, HackerNews, and DEV.to this month."
