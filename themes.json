@@ -1,56 +1,56 @@
 {
   "month": "2026-12",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "themes": [
     {
       "name": "Agentic AI in research",
-      "count": 71,
-      "description": "Articles discussing AI agents that can autonomously perform research tasks, including exploration, data collection, and analysis."
+      "count": 95,
+      "description": "Articles focusing on AI agents that can independently perform research tasks, conduct analysis, and even interact with other systems to achieve research goals."
     },
     {
       "name": "AI coding assistants",
-      "count": 26,
-      "description": "Content focused on AI tools that help developers write, debug, and refactor code, and research around their impact and security."
-    },
-    {
-      "name": "AI usability testing",
-      "count": 16,
-      "description": "Articles covering the use of AI to automate, enhance, or conduct usability testing of products and software."
+      "count": 38,
+      "description": "Content discussing AI tools designed to help developers write, review, and debug code, including their security implications and impact on junior roles."
     },
     {
       "name": "AI summarization",
-      "count": 16,
-      "description": "Focuses on AI's ability to condense large amounts of text, calls, or data into concise summaries for research and analysis."
+      "count": 24,
+      "description": "Articles about AI models and tools that condense large amounts of text, such as meeting notes, research papers, or financial calls, into digestible summaries."
     },
     {
       "name": "Synthetic users",
-      "count": 16,
-      "description": "Explores the creation and use of AI-generated personas, audiences, or individuals for testing and research purposes."
-    },
-    {
-      "name": "AI research tools comparison",
-      "count": 15,
-      "description": "Articles that compare, review, or evaluate different AI tools and platforms for research and analytical tasks."
+      "count": 23,
+      "description": "Discussions on AI-generated content, faces, or voices that mimic human attributes, and their implications in advertising, politics, and companionship."
     },
     {
       "name": "AI chatbot research",
-      "count": 15,
-      "description": "Content detailing research into the behavior, impact, safety, and user interaction with AI chatbots."
+      "count": 22,
+      "description": "Research and studies specifically focused on the capabilities, limitations, safety, and user behavior related to AI chatbots."
     },
     {
-      "name": "AI sentiment feedback",
-      "count": 14,
-      "description": "Covers the application of AI in analyzing customer sentiment, reviews, social media feedback, and other forms of user input."
+      "name": "AI research tools",
+      "count": 19,
+      "description": "Articles detailing various AI-powered tools and platforms used to conduct research across different domains, from finance to general inquiry."
     },
     {
-      "name": "AI qualitative research",
-      "count": 11,
-      "description": "Articles discussing AI's role in qualitative data analysis, including interviews, open-ended responses, and thematic identification."
+      "name": "AI research platform",
+      "count": 19,
+      "description": "Content about platforms and ecosystems that support and enable AI research, development, and deployment."
     },
     {
-      "name": "AI research tools broad",
-      "count": 10,
-      "description": "Broad discussions and overviews of various AI tools and technologies relevant to research across different domains."
+      "name": "AI tool evaluation",
+      "count": 18,
+      "description": "Articles that review, compare, and assess the performance, features, and usability of different AI tools and models."
+    },
+    {
+      "name": "AI workforce impact",
+      "count": 17,
+      "description": "Discussions and studies on how AI is affecting jobs, employment rates, hiring practices, and the skills required in the workforce."
+    },
+    {
+      "name": "AI customer insights",
+      "count": 16,
+      "description": "Articles on how AI is used to gather, analyze, and derive actionable insights from customer data and behavior."
     }
   ],
   "note": "Themes identified by analyzing articles from curated sources, Google News, HackerNews, and DEV.to this month."
