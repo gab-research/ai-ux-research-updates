@@ -1,7 +1,7 @@
 {
   "title": "AI for UX Research",
   "subtitle": "Daily updates on AI applications improving UX research efficiency",
-  "lastUpdated": "2026-12-22T15:46:52.358Z",
+  "lastUpdated": "2026-12-22T21:21:10.960Z",
   "updates": [
     {
       "date": "2026-12-22",
@@ -14,6 +14,18 @@
         "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
       },
       "analysis": "At Nubank, the principles discussed in this article can be integrated into our product development and research workflows to enhance efficiency and innovation. For instance, when refining our PIX transaction experience, AI could analyze vast datasets of user behavior and feedback to identify subtle pain points or predict emerging needs that human researchers might miss. Similarly, for the loan application process, AI could automate preliminary data analysis to identify potential fraud patterns or suggest personalized product offerings based on complex financial profiles, freeing up researchers to focus on higher-level strategic questions and deeper user empathy.\n\nTo apply this, our research team should explore AI tools for sentiment analysis on app reviews, automated synthesis of qualitative data from user interviews, and even predictive modeling of user churn. Researchers should be trained to critically evaluate AI-generated insights, understanding its limitations and potential biases, especially when dealing with sensitive financial information. Guardrails are essential: AI should augment, not replace, human judgment, particularly in areas like customer onboarding or insurance claim processing where empathy and nuanced understanding are paramount. We must ensure AI outputs are validated through traditional UX methods, maintaining our commitment to building trust and delivering exceptional customer experiences without sacrificing human-centricity."
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Designing AI Recommendations Users Can Own",
+      "summary": "AI recommendations work best when the interface gives people what they need to make informed decisions and take ownership of their next steps. This article introduces a five-question diagnostic that helps UX practitioners design decision support around evidence, assumptions, i...",
+      "content": "This Smashing Magazine article emphasizes that effective AI recommendation systems are not about blindly presenting choices, but about empowering users with agency. The core idea is to design interfaces that function as decision support tools, providing transparency and context so users can understand *why* a recommendation is made and feel confident in their subsequent actions. For UX researchers, this is crucial as it shifts the focus from merely integrating AI to thoughtfully designing the user experience around it, ensuring trust and satisfaction. Practically, this means moving beyond simple 'you might also like' widgets to systems that explain the reasoning behind suggestions, enabling users to confidently navigate complex digital financial journeys.",
+      "category": "Survey optimization",
+      "source": {
+        "name": "Smashing Magazine",
+        "url": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/"
+      },
+      "analysis": "At Nubank, this article's principles can be integrated into our existing research workflow, particularly during the discovery and ideation phases for new AI-powered features. For instance, when designing personalized loan offers or proactive PIX payment suggestions, researchers should use the 'five-question diagnostic' to ensure the recommendation interface clearly articulates the evidence and underlying assumptions. This empowers users, whether they are activating a new credit card or managing their insurance policies, to understand the 'why' behind our nudges, fostering trust and reducing decision fatigue.\n\nWhen applying this, researchers should focus on testing different levels of explanation and control. For example, in the onboarding flow, instead of just recommending a savings product, we could test variations where users can see *why* that product is suggested based on their initial profile and toggle certain recommendation drivers. Guardrails are important: we must avoid overwhelming users with too much information, especially in high-stakes scenarios like applying for credit. The goal is to provide just enough transparency to enable informed decisions, not to force users to become AI experts. This iterative testing will ensure our AI recommendations, like those for potential investment opportunities or tailored credit card benefits, are truly user-centric and foster a sense of ownership."
     },
     {
       "date": "2026-12-21",
