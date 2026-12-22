@@ -1,8 +1,20 @@
 {
   "title": "AI for UX Research",
   "subtitle": "Daily updates on AI applications improving UX research efficiency",
-  "lastUpdated": "2026-12-22T06:24:19.490Z",
+  "lastUpdated": "2026-12-22T15:46:52.358Z",
   "updates": [
+    {
+      "date": "2026-12-22",
+      "title": "AI in science: 5 existential questions, answered",
+      "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of ye...",
+      "content": "This MIT Technology Review article delves into the profound implications of artificial intelligence within scientific discovery, posing five fundamental questions about its trajectory and impact. It highlights AI's potential to accelerate research by automating hypothesis generation, experimentation, and data analysis, exemplified by early systems like 'Adam.' For UX researchers, understanding this paradigm shift is crucial as AI increasingly becomes a tool for both generating and consuming knowledge. This means we need to prepare for AI-driven insights that may outpace human cognition and consider how to design user experiences for AI-assisted research tools, ensuring transparency and interpretability for end-users.",
+      "category": "AI for design & research",
+      "source": {
+        "name": "MIT Technology Review",
+        "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
+      },
+      "analysis": "At Nubank, the principles discussed in this article can be integrated into our product development and research workflows to enhance efficiency and innovation. For instance, when refining our PIX transaction experience, AI could analyze vast datasets of user behavior and feedback to identify subtle pain points or predict emerging needs that human researchers might miss. Similarly, for the loan application process, AI could automate preliminary data analysis to identify potential fraud patterns or suggest personalized product offerings based on complex financial profiles, freeing up researchers to focus on higher-level strategic questions and deeper user empathy.\n\nTo apply this, our research team should explore AI tools for sentiment analysis on app reviews, automated synthesis of qualitative data from user interviews, and even predictive modeling of user churn. Researchers should be trained to critically evaluate AI-generated insights, understanding its limitations and potential biases, especially when dealing with sensitive financial information. Guardrails are essential: AI should augment, not replace, human judgment, particularly in areas like customer onboarding or insurance claim processing where empathy and nuanced understanding are paramount. We must ensure AI outputs are validated through traditional UX methods, maintaining our commitment to building trust and delivering exceptional customer experiences without sacrificing human-centricity."
+    },
     {
       "date": "2026-12-21",
       "title": "UX Roundup: Merry Christmas! | UX Christmas Song | Paid Consumer AI | 3 UXR Methods Dominate Job Ads | Bigger AI Is Better AI | Model Release Anxiety | Moving Past UI Monoculture | Usage Meter Worries",

@@ -4,53 +4,53 @@
   "themes": [
     {
       "name": "Agentic AI in research",
-      "count": 95,
-      "description": "Articles focusing on AI agents that can independently perform research tasks, conduct analysis, and even interact with other systems to achieve research goals."
+      "count": 24,
+      "description": "Articles focusing on AI agents performing research tasks, interacting with systems, or acting autonomously in research contexts."
     },
     {
       "name": "AI coding assistants",
-      "count": 38,
-      "description": "Content discussing AI tools designed to help developers write, review, and debug code, including their security implications and impact on junior roles."
+      "count": 15,
+      "description": "Content discussing AI tools that aid developers in writing, debugging, or understanding code."
     },
     {
-      "name": "AI summarization",
-      "count": 24,
-      "description": "Articles about AI models and tools that condense large amounts of text, such as meeting notes, research papers, or financial calls, into digestible summaries."
-    },
-    {
-      "name": "Synthetic users",
-      "count": 23,
-      "description": "Discussions on AI-generated content, faces, or voices that mimic human attributes, and their implications in advertising, politics, and companionship."
-    },
-    {
-      "name": "AI chatbot research",
-      "count": 22,
-      "description": "Research and studies specifically focused on the capabilities, limitations, safety, and user behavior related to AI chatbots."
-    },
-    {
-      "name": "AI research tools",
-      "count": 19,
-      "description": "Articles detailing various AI-powered tools and platforms used to conduct research across different domains, from finance to general inquiry."
-    },
-    {
-      "name": "AI research platform",
-      "count": 19,
-      "description": "Content about platforms and ecosystems that support and enable AI research, development, and deployment."
+      "name": "AI for design & research",
+      "count": 10,
+      "description": "Articles exploring how AI can be integrated into the user experience design and user research processes."
     },
     {
       "name": "AI tool evaluation",
-      "count": 18,
-      "description": "Articles that review, compare, and assess the performance, features, and usability of different AI tools and models."
+      "count": 8,
+      "description": "Content that critically assesses the performance, capabilities, or limitations of specific AI tools and models."
     },
     {
       "name": "AI workforce impact",
-      "count": 17,
-      "description": "Discussions and studies on how AI is affecting jobs, employment rates, hiring practices, and the skills required in the workforce."
+      "count": 5,
+      "description": "Discussions on how AI is changing job roles, team structures, and the overall impact on the workforce, particularly in design and research."
     },
     {
-      "name": "AI customer insights",
-      "count": 16,
-      "description": "Articles on how AI is used to gather, analyze, and derive actionable insights from customer data and behavior."
+      "name": "AI content generation",
+      "count": 5,
+      "description": "Articles about AI systems creating various forms of content, including text, images, audio, and video."
+    },
+    {
+      "name": "AI research tools",
+      "count": 5,
+      "description": "Focuses on AI-powered tools specifically designed to accelerate or enhance scientific and academic research."
+    },
+    {
+      "name": "AI ethics in research",
+      "count": 4,
+      "description": "Explores the ethical considerations, challenges, and best practices surrounding the use of AI in research."
+    },
+    {
+      "name": "Conversational AI in research",
+      "count": 3,
+      "description": "Articles detailing the use of AI for interactive conversations, such as chatbots or virtual assistants, in research settings."
+    },
+    {
+      "name": "AI for product management",
+      "count": 2,
+      "description": "Content that outlines how AI can assist product managers in their decision-making, planning, and execution processes."
     }
   ],
   "note": "Themes identified by analyzing articles from curated sources, Google News, HackerNews, and DEV.to this month."
