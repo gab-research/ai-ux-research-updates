@@ -1,7 +1,7 @@
 {
   "title": "AI for UX Research",
   "subtitle": "Daily updates on AI applications improving UX research efficiency",
-  "lastUpdated": "2026-12-23T05:43:38.517Z",
+  "lastUpdated": "2026-12-23T15:40:08.319Z",
   "updates": [
     {
       "date": "2026-12-22",
@@ -614,18 +614,6 @@
         "url": "https://openai.com/business/customer-stories/clay-plugins-openai"
       },
       "analysis": "At Nubank, this AI advancement can be integrated into our early-stage research phases. For instance, when exploring new features for our PIX service or developing improved loan application flows, researchers could use AI tools to analyze vast amounts of customer feedback from surveys, app store reviews, and support tickets. Instead of manually categorizing qualitative data, AI could identify emerging pain points or unmet needs related to user experience during onboarding or insurance policy selection. This would allow researchers to quickly synthesize trends and formulate hypotheses.\n\nResearchers should approach these AI integrations with a critical eye, remembering that AI is a tool to augment, not replace, human judgment. While AI can surface potential issues in areas like card activation or the complexities of renegotiating loan terms, the nuances of user empathy and contextual understanding remain paramount. We must establish clear guardrails: always validate AI-generated insights with direct user research methods like usability testing or interviews. Furthermore, ensure data privacy and security are maintained throughout the process, especially when dealing with sensitive customer information, to uphold Nubank's commitment to trust and transparency."
-    },
-    {
-      "date": "2026-11-23",
-      "title": "UX Roundup: What’s UX? | UX Trails Developers in AI | Superintelligence | Microsoft IQ | Discoverability | Paid AI Beats Free AI | Context | What Images Users Want | Smell UI | Discreet Communication",
-      "summary": "Explaining UX in 10 minutes | On hard-to-verify work like UX, AI trails coding by about a year but improves just as fast | The path to superintelligence | Microsoft IQ briefs AI agents on enterprise context, but its business plugins ship empty | AI agents remove the need for h...",
-      "content": "Explaining UX in 10 minutes | On hard-to-verify work like UX, AI trails coding by about a year but improves just as fast | The path to superintelligence | Microsoft IQ briefs AI agents on enterprise context, but its business plugins ship empty | AI agents remove the need for humans to operate individual features | New Korean data: the time-saving advantage of a paid AI subscription is nearly twice that of a university degree over a high school diploma | Design for the worst place people will use your product | Analyzing the images people actually generate with AI | Experimenting with smells as a UI medium | Communicating discreetly with personal AI agents | Users invent backup rituals when software forgets their work | Chinese insurance data support the safety advantage of autonomous vehicles",
-      "category": "AI summarization",
-      "source": {
-        "name": "Jakob Nielsen (Substack)",
-        "url": "https://jakobnielsenphd.substack.com/p/ux-roundup-20261123"
-      },
-      "analysis": "At Nubank, this article's insights can be directly applied to enhance our research efficiency and the quality of our user understanding. For instance, when exploring improvements to the PIX transfer experience or the onboarding flow for new credit card holders, researchers can investigate AI tools that summarize qualitative feedback from user interviews or analyze sentiment from app reviews. This would allow us to quickly identify emerging pain points or delights, freeing up valuable research time for deeper qualitative investigations into complex user needs, such as those encountered during the loan application process or when users are setting up insurance policies. We should prioritize exploring AI solutions that are specifically trained on financial contexts to ensure relevance and accuracy, recognizing that 'paid' AI solutions might offer superior performance for critical tasks.\n\nWhen leveraging AI, it's crucial to maintain rigorous human oversight. For example, an AI might help categorize feedback on card activation, but a human researcher must validate these categories and dive deeper into the 'why' behind user behaviors. We must also be mindful of AI's limitations, especially concerning privacy and data security, when analyzing user data for features like credit card limits or personal finance management. Establishing clear guidelines for data anonymization and the responsible use of AI tools in analyzing customer interactions will be paramount. The concept of \"Discreet Communication\" also suggests exploring AI for analyzing subtle communication patterns in user feedback, potentially uncovering unmet needs in sensitive areas like insurance claims."
     }
   ]
 }

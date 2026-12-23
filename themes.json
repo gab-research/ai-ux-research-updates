@@ -3,54 +3,54 @@
   "updated": "2026-12-23",
   "themes": [
     {
-      "name": "Agentic AI research",
-      "count": 166,
-      "description": "This theme covers research and development involving AI agents that can autonomously perform complex tasks and research."
+      "name": "Agentic AI in research",
+      "count": 101,
+      "description": "Focuses on AI agents that can autonomously perform research tasks, make decisions, and interact with systems to achieve research objectives."
     },
     {
       "name": "AI coding assistants",
-      "count": 55,
-      "description": "Articles focusing on AI tools that assist developers in writing, debugging, and testing code."
-    },
-    {
-      "name": "AI summarization & insights",
-      "count": 35,
-      "description": "This theme covers AI applications that condense large amounts of text or data into concise summaries and actionable insights."
-    },
-    {
-      "name": "AI usability testing",
-      "count": 16,
-      "description": "Articles that discuss the use of AI to automate or enhance the process of testing product usability."
-    },
-    {
-      "name": "AI qualitative research",
-      "count": 16,
-      "description": "This theme focuses on AI applications used to analyze qualitative data, conduct interviews, and extract themes from open-ended feedback."
+      "count": 61,
+      "description": "Covers tools and research related to AI that helps developers write, debug, and refactor code."
     },
     {
       "name": "AI chatbot research",
-      "count": 36,
-      "description": "This theme covers research specifically on the behavior, impact, and safety of AI chatbots across various applications."
+      "count": 50,
+      "description": "Examines the use, impact, safety, and research surrounding conversational AI agents like ChatGPT and Gemini."
     },
     {
       "name": "AI research tools",
-      "count": 12,
-      "description": "Articles discussing a broad range of AI-powered tools designed to assist researchers in their work, from data analysis to information gathering."
+      "count": 44,
+      "description": "Highlights specific AI-powered tools and platforms designed to assist researchers in various aspects of their work."
     },
     {
-      "name": "AI for design & research",
+      "name": "AI research platform",
+      "count": 38,
+      "description": "Features AI platforms and infrastructures built to support and accelerate scientific and technological research."
+    },
+    {
+      "name": "AI usability testing",
       "count": 15,
-      "description": "This theme covers the application of AI to aid in the design process and support user research activities."
+      "description": "Covers AI applications and techniques specifically used to test and improve the usability of products and software."
     },
     {
-      "name": "AI workforce impact",
-      "count": 25,
-      "description": "Articles examining how AI is affecting jobs, skills, and the overall workforce, including recruitment and displacement."
+      "name": "AI summarization",
+      "count": 15,
+      "description": "Focuses on AI's ability to condense large amounts of text, data, or media into concise summaries."
     },
     {
-      "name": "Synthetic users",
-      "count": 20,
-      "description": "This theme focuses on the creation and use of AI-generated or simulated users for research and testing purposes."
+      "name": "AI recruitment research",
+      "count": 15,
+      "description": "Investigates the impact and use of AI in the hiring process, from candidate sourcing to job market analysis."
+    },
+    {
+      "name": "AI research tools comparison",
+      "count": 15,
+      "description": "Provides comparisons, reviews, and evaluations of various AI tools available for research and development."
+    },
+    {
+      "name": "AI testing automation",
+      "count": 14,
+      "description": "Explores how AI is used to automate various testing processes in software development and product lifecycle management."
     }
   ],
   "note": "Themes identified by analyzing articles from curated sources, Google News, HackerNews, and DEV.to this month."
