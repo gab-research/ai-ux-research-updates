@@ -4,53 +4,53 @@
   "themes": [
     {
       "name": "Agentic AI in research",
-      "count": 104,
-      "description": "Focuses on AI agents that can autonomously perform research tasks, interact with systems, and execute multi-step processes."
+      "count": 52,
+      "description": "Articles focusing on AI agents capable of autonomous action and decision-making within research contexts, including their development, applications, and security implications."
     },
     {
       "name": "AI coding assistants",
-      "count": 50,
-      "description": "Covers AI tools designed to help developers write, debug, and refactor code, including code generation and review."
+      "count": 34,
+      "description": "Content related to AI tools that help developers write, debug, and understand code, including their impact on the software development lifecycle and security."
     },
     {
       "name": "AI research tools",
-      "count": 48,
-      "description": "Articles about platforms and tools specifically designed to aid researchers in gathering, analyzing, and synthesizing information."
+      "count": 29,
+      "description": "Articles discussing a broad range of AI-powered tools and platforms designed to assist researchers in various aspects of their work, from data collection to analysis."
     },
     {
-      "name": "AI for design & research",
-      "count": 29,
-      "description": "Explores how AI is directly applied to the design process, from generating UI elements to informing design decisions."
+      "name": "AI chatbot research",
+      "count": 26,
+      "description": "Focuses on studies and discussions about the capabilities, limitations, safety, and user interactions with AI chatbots across different domains."
+    },
+    {
+      "name": "AI research tools comparison",
+      "count": 18,
+      "description": "Articles that compare and evaluate different AI research tools and platforms based on their features, performance, and suitability for specific tasks."
     },
     {
       "name": "AI summarization",
-      "count": 28,
-      "description": "Focuses on AI's ability to condense large amounts of text or data into concise summaries, extracting key information."
+      "count": 17,
+      "description": "Content related to AI's ability to condense large amounts of text or data into concise summaries, providing key insights and overviews."
+    },
+    {
+      "name": "AI workforce impact",
+      "count": 17,
+      "description": "Articles examining how AI is affecting jobs, employment rates, skill requirements, and the overall structure of the workforce."
+    },
+    {
+      "name": "AI usability testing",
+      "count": 16,
+      "description": "Discussions and case studies on testing AI systems and AI-powered features for their ease of use, effectiveness, and user experience."
     },
     {
       "name": "AI testing automation",
-      "count": 26,
-      "description": "Articles detailing the use of AI in automating testing processes for software, products, and systems."
+      "count": 15,
+      "description": "Articles on using AI to automate various aspects of software testing, including test case generation, execution, and analysis."
     },
     {
-      "name": "AI customer insights",
-      "count": 25,
-      "description": "Covers how AI is used to analyze customer behavior, feedback, and data to generate actionable insights."
-    },
-    {
-      "name": "AI research platform",
-      "count": 25,
-      "description": "Discusses platforms and ecosystems built to support AI research, development, and deployment."
-    },
-    {
-      "name": "AI sentiment feedback",
-      "count": 23,
-      "description": "Focuses on AI's capability to analyze and understand the emotional tone and opinions expressed in user feedback and text data."
-    },
-    {
-      "name": "AI for product research",
-      "count": 20,
-      "description": "Articles on how AI is utilized in the process of researching and developing new products."
+      "name": "AI qualitative research",
+      "count": 13,
+      "description": "Content focusing on AI's application in qualitative data analysis, such as interview transcription, thematic analysis, and pattern identification."
     }
   ],
   "note": "Themes identified by analyzing articles from curated sources, Google News, HackerNews, and DEV.to this month."
