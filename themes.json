@@ -1,56 +1,56 @@
 {
   "month": "2026-12",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "themes": [
     {
       "name": "Agentic AI in research",
-      "count": 113,
-      "description": "Covers research and development focusing on AI agents capable of independent action and complex task execution in research contexts."
-    },
-    {
-      "name": "AI research tools",
-      "count": 99,
-      "description": "Focuses on AI-powered platforms, software, and frameworks designed to assist researchers in various stages of their work."
-    },
-    {
-      "name": "AI summarization",
-      "count": 48,
-      "description": "Articles discussing AI's ability to condense large amounts of text or data into concise summaries and actionable insights."
+      "count": 64,
+      "description": "Covers AI systems designed to perform research tasks autonomously, making decisions and taking actions to achieve research goals."
     },
     {
       "name": "AI coding assistants",
-      "count": 43,
-      "description": "Explores AI tools and platforms that assist developers in writing, debugging, and optimizing code."
+      "count": 34,
+      "description": "Focuses on AI tools that help developers write, debug, and optimize code."
     },
     {
       "name": "AI chatbot research",
-      "count": 42,
-      "description": "Articles investigating the capabilities, limitations, ethical considerations, and user interactions with AI chatbots."
-    },
-    {
-      "name": "AI workforce impact",
-      "count": 37,
-      "description": "Covers research and discussions on how AI is affecting jobs, skills, and employment across various industries."
-    },
-    {
-      "name": "AI for design & research",
-      "count": 27,
-      "description": "Articles detailing the application of AI in the design process and user research methodologies."
-    },
-    {
-      "name": "Synthetic users",
-      "count": 25,
-      "description": "Focuses on the creation and use of artificial or simulated users for testing, research, and product development."
+      "count": 32,
+      "description": "Explores the use and impact of AI chatbots in various research contexts, including user interaction and mental health studies."
     },
     {
       "name": "AI testing automation",
+      "count": 27,
+      "description": "Details AI applications in automating software testing, validation, and quality assurance processes."
+    },
+    {
+      "name": "AI workforce impact",
+      "count": 24,
+      "description": "Analyzes how AI is reshaping jobs, skills requirements, and the overall employment landscape."
+    },
+    {
+      "name": "AI research tools",
       "count": 23,
-      "description": "Explores AI's role in automating the testing of software, products, and systems, including bug detection and verification."
+      "description": "Highlights AI-powered platforms and tools designed to aid researchers in data analysis, discovery, and knowledge synthesis."
+    },
+    {
+      "name": "AI design research",
+      "count": 16,
+      "description": "Focuses on AI's role in the design process, from ideation and prototyping to user interface and experience design."
+    },
+    {
+      "name": "AI summarization",
+      "count": 14,
+      "description": "Covers AI applications for condensing large amounts of text, audio, or video into concise summaries."
     },
     {
       "name": "AI customer insights",
-      "count": 22,
-      "description": "Articles on using AI to gather, analyze, and interpret customer data for better understanding and product development."
+      "count": 14,
+      "description": "Explores how AI is used to gather, analyze, and interpret customer data for better understanding and engagement."
+    },
+    {
+      "name": "AI for product management",
+      "count": 12,
+      "description": "Details how AI can be leveraged by product managers for strategy, development, and optimization."
     }
   ],
   "note": "Themes identified by analyzing articles from curated sources, Google News, HackerNews, and DEV.to this month."
