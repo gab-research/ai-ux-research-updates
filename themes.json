@@ -1,56 +1,56 @@
 {
   "month": "2026-12",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "themes": [
     {
-      "name": "AI research tools",
-      "count": 128,
-      "description": "New AI tool launches, reviews, and platforms built for research workflows."
-    },
-    {
-      "name": "Conversational AI in research",
-      "count": 77,
-      "description": "Chatbots, virtual assistants, and voice AI in research contexts."
-    },
-    {
-      "name": "Survey optimization",
-      "count": 70,
-      "description": "AI tools for designing better surveys, reducing bias, and analyzing responses."
+      "name": "Agentic AI in research",
+      "count": 49,
+      "description": "Focuses on AI agents performing research tasks autonomously, from hypothesis generation to data analysis."
     },
     {
       "name": "AI coding assistants",
-      "count": 56,
-      "description": "Copilot, Claude Code, Cursor, and other AI tools for code generation and development."
+      "count": 41,
+      "description": "Covers AI tools that help developers write, debug, and optimize code."
+    },
+    {
+      "name": "AI chatbot research",
+      "count": 36,
+      "description": "Examines the use, behavior, and impact of AI chatbots in various research contexts, including user interactions and AI safety."
+    },
+    {
+      "name": "AI research tools",
+      "count": 34,
+      "description": "Encompasses a broad category of AI-powered platforms and software designed to facilitate research activities."
+    },
+    {
+      "name": "AI research platform",
+      "count": 33,
+      "description": "Features AI platforms designed for scientific discovery, data analysis, and advanced research initiatives."
     },
     {
       "name": "AI workforce impact",
-      "count": 41,
-      "description": "AI replacing roles, future of work, skills gap, reskilling, and organizational change."
-    },
-    {
-      "name": "Agentic AI in research",
-      "count": 39,
-      "description": "Autonomous AI agents running research tasks, multi-agent frameworks, and orchestration."
-    },
-    {
-      "name": "AI-powered data analysis",
-      "count": 32,
-      "description": "Automated data analysis, clustering, segmentation, and pattern detection."
-    },
-    {
-      "name": "AI ethics in research",
-      "count": 18,
-      "description": "Bias, fairness, responsible AI, privacy, and trust in research."
+      "count": 25,
+      "description": "Analyzes how AI is affecting jobs, skills, and the overall labor market."
     },
     {
       "name": "AI summarization",
-      "count": 14,
-      "description": "Automated transcript summaries, theme extraction, and affinity mapping."
+      "count": 23,
+      "description": "Focuses on AI's ability to condense large amounts of text or data into concise summaries."
     },
     {
-      "name": "Predictive UX",
-      "count": 13,
-      "description": "Personalization, recommendation engines, and predictive user analytics."
+      "name": "AI research tools comparison",
+      "count": 21,
+      "description": "Involves comparisons and reviews of various AI tools and platforms used for research purposes."
+    },
+    {
+      "name": "AI recruitment research",
+      "count": 19,
+      "description": "Covers research into AI's role in hiring, talent acquisition, and job market analysis."
+    },
+    {
+      "name": "AI design research",
+      "count": 17,
+      "description": "Explores AI's application in user interface and user experience design processes."
     }
   ],
   "note": "Themes identified by analyzing articles from curated sources, Google News, HackerNews, and DEV.to this month."
