@@ -1,56 +1,56 @@
 {
   "month": "2026-12",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "themes": [
     {
       "name": "Agentic AI in research",
-      "count": 93,
-      "description": "Focuses on AI agents designed to autonomously conduct research, analyze data, and generate insights without constant human intervention."
+      "count": 176,
+      "description": "Focuses on AI agents capable of performing multi-step research tasks autonomously, often involving planning, execution, and self-correction for research-oriented goals."
     },
     {
       "name": "AI coding assistants",
-      "count": 55,
-      "description": "Covers AI tools that help developers write, debug, and optimize code, impacting the software development lifecycle and junior developer roles."
+      "count": 105,
+      "description": "Covers AI tools that assist developers in writing, debugging, and reviewing code, including code generation, error detection, and code explanation."
     },
     {
       "name": "AI research tools",
-      "count": 43,
-      "description": "Encompasses a broad category of AI-powered platforms and software designed to assist researchers in various stages of their work."
-    },
-    {
-      "name": "AI summarization",
-      "count": 35,
-      "description": "Highlights AI capabilities that condense large amounts of text, such as meeting transcripts or research papers, into concise summaries."
-    },
-    {
-      "name": "Synthetic users",
-      "count": 29,
-      "description": "Explores the use of AI-generated personas or data to simulate user behavior for research and testing purposes."
-    },
-    {
-      "name": "AI for product management",
-      "count": 24,
-      "description": "Focuses on AI applications that aid in product development, strategy, and market analysis."
+      "count": 68,
+      "description": "Encompasses a broad category of AI-powered platforms and applications designed to assist researchers in various stages of their work, from data collection to analysis."
     },
     {
       "name": "AI chatbot research",
-      "count": 20,
-      "description": "Details research into the behavior, safety, and effectiveness of AI chatbots across various domains."
+      "count": 65,
+      "description": "Examines the capabilities, limitations, safety concerns, and user interactions with AI chatbots, particularly in conversational contexts."
     },
     {
       "name": "AI workforce impact",
-      "count": 19,
-      "description": "Covers studies and discussions on how AI is reshaping job markets, skills, and employment."
+      "count": 58,
+      "description": "Discusses the effects of AI on jobs, employment, skills, and the future of work across various industries and roles."
+    },
+    {
+      "name": "AI summarization",
+      "count": 44,
+      "description": "Focuses on AI's ability to condense large amounts of text into concise summaries, useful for reports, meetings, and research findings."
     },
     {
       "name": "AI testing automation",
-      "count": 18,
-      "description": "Focuses on AI tools and techniques used to automate the testing of software and AI systems."
+      "count": 40,
+      "description": "Details the use of AI for automating software testing processes, including test generation, execution, and analysis of results."
     },
     {
-      "name": "AI sentiment feedback",
-      "count": 15,
-      "description": "Examines how AI analyzes and interprets user feedback, reviews, and social media sentiment."
+      "name": "AI customer insights",
+      "count": 39,
+      "description": "Covers AI applications that analyze customer data to derive insights into behavior, preferences, and market trends for business strategy."
+    },
+    {
+      "name": "AI research tools comparison",
+      "count": 34,
+      "description": "Compares and evaluates different AI tools and models based on performance, features, cost, and suitability for specific research tasks."
+    },
+    {
+      "name": "AI for design & research",
+      "count": 17,
+      "description": "Explores how AI is integrated into design processes and how it assists in user research, including generative design and AI-assisted ideation."
     }
   ],
   "note": "Themes identified by analyzing articles from curated sources, Google News, HackerNews, and DEV.to this month."
