@@ -1,8 +1,20 @@
 {
   "title": "AI for UX Research",
   "subtitle": "Daily updates on AI applications improving UX research efficiency",
-  "lastUpdated": "2026-12-29T06:50:52.140Z",
+  "lastUpdated": "2026-12-29T16:22:52.943Z",
   "updates": [
+    {
+      "date": "2026-12-29",
+      "title": "Manual Vs. Automated Accessibility Testing: Where Each One Failed Me",
+      "summary": "Prioritizing accessibility benefits everyone, from people with and without disabilities to businesses and the wider community. Testing plays a key role in making that happen. Here’s what manual and automated accessibility testing can do, where each falls short, and why combini...",
+      "content": "Prioritizing accessibility benefits everyone, from people with and without disabilities to businesses and the wider community. Testing plays a key role in making that happen. Here’s what manual and automated accessibility testing can do, where each falls short, and why combining the two helps uncover more accessibility issues.",
+      "category": "Automated usability checks",
+      "source": {
+        "name": "Smashing Magazine",
+        "url": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/"
+      },
+      "analysis": ""
+    },
     {
       "date": "2026-12-27",
       "title": "The danger of delegating UX research synthesis to AI",
