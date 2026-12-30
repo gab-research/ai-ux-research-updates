@@ -1,7 +1,7 @@
 {
   "title": "AI for UX Research",
   "subtitle": "Daily updates on AI applications improving UX research efficiency",
-  "lastUpdated": "2026-12-30T05:54:57.711Z",
+  "lastUpdated": "2026-12-30T16:17:26.987Z",
   "updates": [
     {
       "date": "2026-12-29",
@@ -506,18 +506,6 @@
         "url": "https://uxdesign.cc/when-genais-color-brew-for-color-deficiency-726146d4dbb6?source=rss----138adf9c44c---4"
       },
       "analysis": "At Nubank, this insight can be integrated into our design exploration and validation phases. When leveraging GenAI tools to generate visual assets for new features or redesigns, such as creating color schemes for a PIX transaction confirmation screen or marketing materials for insurance products, researchers should actively prompt the AI to consider accessibility standards informed by ColorBrewer's principles. This means ensuring generated palettes adhere to contrast ratios and avoid problematic color combinations that hinder colorblind users, thereby enhancing the inclusivity of our onboarding flows or card activation screens.\n\nResearchers should therefore use this knowledge to critically evaluate AI-generated color suggestions, cross-referencing them with accessibility guidelines and potentially even using ColorBrewer itself to benchmark the AI's output. While GenAI offers speed, human oversight guided by established accessibility frameworks is paramount. Limitations include the potential for GenAI to 'hallucinate' or default to less accessible palettes if not explicitly guided, necessitating careful validation to ensure all Nubank products, from loan application interfaces to in-app support chat, are universally usable."
-    },
-    {
-      "date": "2026-11-30",
-      "title": "UX Roundup: AI Findings Outdated | AI Video Progress | Content Factories | Plain Language | AI Field Research | End of Specialization | AI Sketching | Icon Labels | Rising Expectations | AI Delegation",
-      "summary": "44% of famous claims about AI have expired | Case study in AI content: Richard III as a video and a comic book | AI content will follow the path of AI coding | Plain language outperforms legalese | How real companies use AI: findings from field research | AI is bundling skills...",
-      "content": "44% of famous claims about AI have expired | Case study in AI content: Richard III as a video and a comic book | AI content will follow the path of AI coding | Plain language outperforms legalese | How real companies use AI: findings from field research | AI is bundling skills that used to be separate | Designers use AI to sketch early options, then finish by hand | Labels improve icon usability | Users’ rising expectations make them harsher critics of unchanged AI | Users will delegate only select tasks to AI agents",
-      "category": "Survey optimization",
-      "source": {
-        "name": "Jakob Nielsen (Substack)",
-        "url": "https://jakobnielsenphd.substack.com/p/ux-roundup-20261130"
-      },
-      "analysis": "At Nubank, this rapid AI evolution means our research practices must be agile and grounded in verifiable, up-to-date insights. Researchers should actively integrate AI tools into their workflow, but with a critical lens, constantly questioning the provenance and current relevance of AI-generated findings. For instance, when using AI to analyze user feedback on new features like card activation or insurance policy onboarding, researchers must cross-reference AI summaries with raw data and human interpretation to avoid relying on outdated AI models or biased outputs.  The emphasis on plain language also reinforces our commitment to clear, accessible communication with our users, a principle that should guide how we present research findings internally and how we advocate for user-centric product design across Nubank's offerings, from loan disbursement to PIX transfers."
     },
     {
       "date": "2026-11-30",

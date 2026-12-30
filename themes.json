@@ -4,53 +4,53 @@
   "themes": [
     {
       "name": "Agentic AI in research",
-      "count": 32,
-      "description": "Articles discussing AI agents performing research tasks, autonomous agents, or agentic development."
+      "count": 71,
+      "description": "Articles discussing AI agents that can autonomously perform research tasks, make decisions, and execute actions within research workflows."
     },
     {
       "name": "AI coding assistants",
-      "count": 8,
-      "description": "Content focused on AI tools that assist with writing, debugging, or understanding code."
-    },
-    {
-      "name": "AI for design & research",
-      "count": 7,
-      "description": "Articles that explore AI's role in assisting or augmenting UX design and research processes."
-    },
-    {
-      "name": "Synthetic users",
-      "count": 3,
-      "description": "Content related to using AI to simulate user behavior for testing or research purposes."
-    },
-    {
-      "name": "AI summarization",
-      "count": 3,
-      "description": "Articles about AI tools that condense long texts, research papers, or conversations into concise summaries."
-    },
-    {
-      "name": "AI tool evaluation",
-      "count": 3,
-      "description": "Discussions that compare, review, or assess the performance and costs of various AI tools."
-    },
-    {
-      "name": "AI workforce impact",
-      "count": 2,
-      "description": "Articles addressing how AI is changing jobs, professions, and the overall impact on the workforce."
-    },
-    {
-      "name": "Automated usability checks",
-      "count": 2,
-      "description": "Content on AI performing automated checks for common usability issues or accessibility problems."
+      "count": 59,
+      "description": "Content focused on AI tools that assist developers with writing, debugging, and analyzing code."
     },
     {
       "name": "AI research tools",
-      "count": 2,
-      "description": "Articles highlighting specific AI-powered tools designed to aid in scientific or market research."
+      "count": 51,
+      "description": "Articles detailing specific AI platforms, software, or frameworks designed to aid in various research activities."
     },
     {
-      "name": "AI ethics in research",
-      "count": 2,
-      "description": "Discussions about the ethical considerations and challenges of using AI in research contexts."
+      "name": "AI summarization",
+      "count": 39,
+      "description": "Focuses on AI applications that condense large amounts of text or data into concise summaries."
+    },
+    {
+      "name": "AI chatbot research",
+      "count": 34,
+      "description": "Explores the behavior, capabilities, limitations, and user interactions with AI-powered chatbots, particularly in research contexts."
+    },
+    {
+      "name": "AI workforce impact",
+      "count": 30,
+      "description": "Research and discussion on how AI affects job roles, hiring, skills, and the overall labor market."
+    },
+    {
+      "name": "AI usability testing",
+      "count": 27,
+      "description": "Articles discussing the application of AI in testing the usability of products and interfaces, and evaluating AI tools themselves."
+    },
+    {
+      "name": "AI tool evaluation",
+      "count": 23,
+      "description": "Content that compares, reviews, and tests the performance and effectiveness of various AI tools for specific tasks."
+    },
+    {
+      "name": "Synthetic users",
+      "count": 23,
+      "description": "Articles about the creation and use of artificial user personas or data for research and testing purposes."
+    },
+    {
+      "name": "AI for design & research",
+      "count": 15,
+      "description": "Content that specifically addresses how AI is integrated into the workflows of UX design and user research."
     }
   ],
   "note": "Themes identified by analyzing articles from curated sources, Google News, HackerNews, and DEV.to this month."
