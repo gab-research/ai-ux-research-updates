@@ -1,56 +1,56 @@
 {
   "month": "2026-12",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "themes": [
     {
       "name": "Agentic AI in research",
-      "count": 78,
-      "description": "Articles discussing AI agents that can independently perform research tasks, formulate hypotheses, and execute research processes."
+      "count": 32,
+      "description": "Articles discussing AI agents performing research tasks, autonomous agents, or agentic development."
     },
     {
       "name": "AI coding assistants",
-      "count": 42,
-      "description": "Tools and research focused on AI that helps developers write, debug, and refactor code."
+      "count": 8,
+      "description": "Content focused on AI tools that assist with writing, debugging, or understanding code."
     },
     {
-      "name": "AI research tools",
-      "count": 38,
-      "description": "General tools and platforms that leverage AI to assist in various research activities."
-    },
-    {
-      "name": "AI summarization",
-      "count": 32,
-      "description": "AI applications that condense large amounts of text, data, or conversations into concise summaries."
+      "name": "AI for design & research",
+      "count": 7,
+      "description": "Articles that explore AI's role in assisting or augmenting UX design and research processes."
     },
     {
       "name": "Synthetic users",
-      "count": 31,
-      "description": "The creation and use of artificial users or personas for testing, research, and simulation purposes."
+      "count": 3,
+      "description": "Content related to using AI to simulate user behavior for testing or research purposes."
     },
     {
-      "name": "AI summarization insights",
-      "count": 26,
-      "description": "AI applications focused on extracting actionable insights from summarized data, reports, or conversations."
+      "name": "AI summarization",
+      "count": 3,
+      "description": "Articles about AI tools that condense long texts, research papers, or conversations into concise summaries."
     },
     {
       "name": "AI tool evaluation",
-      "count": 20,
-      "description": "Content that compares, tests, and reviews different AI tools and platforms for specific research or design tasks."
+      "count": 3,
+      "description": "Discussions that compare, review, or assess the performance and costs of various AI tools."
     },
     {
       "name": "AI workforce impact",
-      "count": 20,
-      "description": "Research and analysis on how AI is affecting jobs, skills, and the overall structure of the workforce."
+      "count": 2,
+      "description": "Articles addressing how AI is changing jobs, professions, and the overall impact on the workforce."
     },
     {
-      "name": "AI-powered data analysis",
-      "count": 18,
-      "description": "AI techniques and tools used to analyze datasets, identify patterns, and derive insights."
+      "name": "Automated usability checks",
+      "count": 2,
+      "description": "Content on AI performing automated checks for common usability issues or accessibility problems."
     },
     {
-      "name": "AI chatbot research",
-      "count": 18,
-      "description": "Studies and articles investigating the behavior, capabilities, and limitations of AI-powered chatbots."
+      "name": "AI research tools",
+      "count": 2,
+      "description": "Articles highlighting specific AI-powered tools designed to aid in scientific or market research."
+    },
+    {
+      "name": "AI ethics in research",
+      "count": 2,
+      "description": "Discussions about the ethical considerations and challenges of using AI in research contexts."
     }
   ],
   "note": "Themes identified by analyzing articles from curated sources, Google News, HackerNews, and DEV.to this month."
