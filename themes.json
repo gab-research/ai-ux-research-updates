@@ -4,53 +4,53 @@
   "themes": [
     {
       "name": "Agentic AI in research",
-      "count": 71,
-      "description": "Articles discussing AI agents that can autonomously perform research tasks, make decisions, and execute actions within research workflows."
-    },
-    {
-      "name": "AI coding assistants",
-      "count": 59,
-      "description": "Content focused on AI tools that assist developers with writing, debugging, and analyzing code."
-    },
-    {
-      "name": "AI research tools",
-      "count": 51,
-      "description": "Articles detailing specific AI platforms, software, or frameworks designed to aid in various research activities."
+      "count": 120,
+      "description": "Covers AI agents performing research tasks, self-directed research, and AI collaborating on research."
     },
     {
       "name": "AI summarization",
-      "count": 39,
-      "description": "Focuses on AI applications that condense large amounts of text or data into concise summaries."
+      "count": 30,
+      "description": "Focuses on AI's ability to condense large amounts of text, data, or conversations into concise summaries and insights."
     },
     {
-      "name": "AI chatbot research",
-      "count": 34,
-      "description": "Explores the behavior, capabilities, limitations, and user interactions with AI-powered chatbots, particularly in research contexts."
+      "name": "AI research tools",
+      "count": 32,
+      "description": "Articles detailing specific tools or platforms designed to aid researchers in their work using AI."
+    },
+    {
+      "name": "AI coding assistants",
+      "count": 41,
+      "description": "Discusses AI tools that help developers write, debug, and understand code."
     },
     {
       "name": "AI workforce impact",
-      "count": 30,
-      "description": "Research and discussion on how AI affects job roles, hiring, skills, and the overall labor market."
+      "count": 47,
+      "description": "Articles analyzing how AI affects jobs, hiring, and the skills required in the workforce."
     },
     {
-      "name": "AI usability testing",
-      "count": 27,
-      "description": "Articles discussing the application of AI in testing the usability of products and interfaces, and evaluating AI tools themselves."
+      "name": "AI chatbot research",
+      "count": 40,
+      "description": "Examines user interactions with chatbots, their capabilities, and limitations, especially in areas like medical advice."
     },
     {
-      "name": "AI tool evaluation",
-      "count": 23,
-      "description": "Content that compares, reviews, and tests the performance and effectiveness of various AI tools for specific tasks."
+      "name": "AI testing automation",
+      "count": 45,
+      "description": "Covers AI's role in automating software testing, quality assurance, and performance checks."
+    },
+    {
+      "name": "AI customer insights",
+      "count": 38,
+      "description": "Focuses on AI applications for understanding customer behavior, preferences, and feedback."
     },
     {
       "name": "Synthetic users",
-      "count": 23,
-      "description": "Articles about the creation and use of artificial user personas or data for research and testing purposes."
+      "count": 35,
+      "description": "Articles discussing the creation and use of simulated users or personas for testing and research."
     },
     {
-      "name": "AI for design & research",
-      "count": 15,
-      "description": "Content that specifically addresses how AI is integrated into the workflows of UX design and user research."
+      "name": "AI for product management",
+      "count": 29,
+      "description": "Explores how AI is used to assist in product development, roadmapping, and feature prioritization."
     }
   ],
   "note": "Themes identified by analyzing articles from curated sources, Google News, HackerNews, and DEV.to this month."

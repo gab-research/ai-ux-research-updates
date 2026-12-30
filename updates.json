@@ -1,7 +1,7 @@
 {
   "title": "AI for UX Research",
   "subtitle": "Daily updates on AI applications improving UX research efficiency",
-  "lastUpdated": "2026-12-30T16:17:26.987Z",
+  "lastUpdated": "2026-12-30T21:58:04.961Z",
   "updates": [
     {
       "date": "2026-12-29",
@@ -506,18 +506,6 @@
         "url": "https://uxdesign.cc/when-genais-color-brew-for-color-deficiency-726146d4dbb6?source=rss----138adf9c44c---4"
       },
       "analysis": "At Nubank, this insight can be integrated into our design exploration and validation phases. When leveraging GenAI tools to generate visual assets for new features or redesigns, such as creating color schemes for a PIX transaction confirmation screen or marketing materials for insurance products, researchers should actively prompt the AI to consider accessibility standards informed by ColorBrewer's principles. This means ensuring generated palettes adhere to contrast ratios and avoid problematic color combinations that hinder colorblind users, thereby enhancing the inclusivity of our onboarding flows or card activation screens.\n\nResearchers should therefore use this knowledge to critically evaluate AI-generated color suggestions, cross-referencing them with accessibility guidelines and potentially even using ColorBrewer itself to benchmark the AI's output. While GenAI offers speed, human oversight guided by established accessibility frameworks is paramount. Limitations include the potential for GenAI to 'hallucinate' or default to less accessible palettes if not explicitly guided, necessitating careful validation to ensure all Nubank products, from loan application interfaces to in-app support chat, are universally usable."
-    },
-    {
-      "date": "2026-11-30",
-      "title": "Forgotten, or just hidden? Stress testing how AI models unlearn",
-      "summary": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different picture when researchers changed the questions and used strategic prompts. The fin...",
-      "content": "When AI “forgets,” is the information really gone? Standard tests can suggest an AI model has successfully forgotten specific information. A controlled Microsoft Research study found a different picture when researchers changed the questions and used strategic prompts. The findings point to a gap between looking like information is forgotten and making it resistant to recovery. The post Forgotten, or just hidden? Stress testing how AI models unlearn appeared first on Microsoft Research.",
-      "category": "Survey optimization",
-      "source": {
-        "name": "Microsoft Research",
-        "url": "https://www.microsoft.com/en-us/research/blog/forgotten-or-just-hidden-stress-testing-how-ai-models-unlearn/"
-      },
-      "analysis": "At Nubank, this research directly impacts our data privacy testing and user trust initiatives, particularly concerning sensitive customer information. When developing or updating AI-driven features for PIX, loan pre-approval, or onboarding flows, researchers should incorporate adversarial testing. This means actively trying to 'trick' the AI into revealing information it's supposed to have forgotten, mimicking the Microsoft study's approach with varied prompts and contextual shifts. For example, after a user's card has been activated and associated data supposedly purged, researchers could probe the system with subtly different phrasing about their activation experience to see if residual data can be accessed.\n\nThis approach should be integrated into our QA and ethical AI review processes, not just during initial development but also for ongoing model maintenance. Guardrails are essential: this is not about malicious intent but about robust validation. Limitations include the complexity and computational cost of such extensive testing, and the fact that AI models are constantly evolving. Therefore, we should prioritize stress testing for critical data points, such as those related to personal identification, financial history used in loan assessments, and insurance policy details, ensuring we meet stringent privacy regulations and maintain the high level of trust our customers place in Nubank."
     }
   ]
 }
