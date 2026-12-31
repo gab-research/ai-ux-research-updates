@@ -1,8 +1,20 @@
 {
   "title": "AI for UX Research",
   "subtitle": "Daily updates on AI applications improving UX research efficiency",
-  "lastUpdated": "2026-12-31T05:55:57.328Z",
+  "lastUpdated": "2026-12-31T16:13:38.445Z",
   "updates": [
+    {
+      "date": "2026-12-31",
+      "title": "Beyond the interface: how AI is rewriting UX",
+      "summary": "Beyond the interface: how AI is rewriting UX",
+      "content": "This article posits that AI is moving beyond merely optimizing existing interfaces, and instead is fundamentally altering the UX research process itself.  It argues that AI's ability to analyze vast datasets, identify subtle patterns, and even generate synthetic user data, empowers researchers to gain deeper, more nuanced insights.  For UX researchers at Nubank, this means a potential shift from qualitative, labor-intensive analysis to more data-driven, predictive approaches, ultimately leading to more efficient and effective product development. The practical implication is the opportunity to uncover unmet user needs and predict future behaviors across a wide range of Nubank's offerings, from PIX transactions to the loan application process.",
+      "category": "AI content generation",
+      "source": {
+        "name": "UX Collective (Medium)",
+        "url": "https://uxdesign.cc/beyond-the-interface-how-ai-is-rewriting-ux-df8110a2cfc0?source=rss----138adf9c44c---4"
+      },
+      "analysis": "At Nubank, AI's impact on UX research can be integrated across our existing workflows, particularly in the early stages of discovery and the later stages of validation. For instance, AI tools can analyze large volumes of customer support tickets and app feedback related to PIX usage or loan applications to proactively identify pain points or emerging trends that manual review might miss. Researchers can leverage these AI-driven insights to inform hypotheses for qualitative studies, making our research more targeted and impactful. This also extends to synthesizing user research findings from multiple sources, such as surveys and usability tests for card activation or onboarding, to create comprehensive user journey maps.\n\nWhen applying AI, our researchers should focus on augmenting, not replacing, human intuition. AI can help identify correlations in data, but human researchers are crucial for understanding the 'why' behind user behaviors, especially in sensitive areas like insurance product consideration. We must also establish clear guardrails: ensuring data privacy and security when using AI tools, particularly with sensitive financial data.  Furthermore, we need to be mindful of potential biases in AI algorithms, which could inadvertently skew research findings, especially in a diverse market like Brazil.  Regular validation of AI-generated insights with qualitative methods will be critical to maintain the human-centered core of our UX practice at Nubank."
+    },
     {
       "date": "2026-12-29",
       "title": "Manual Vs. Automated Accessibility Testing: Where Each One Failed Me",

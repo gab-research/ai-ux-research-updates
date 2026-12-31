@@ -4,53 +4,53 @@
   "themes": [
     {
       "name": "Agentic AI in research",
-      "count": 152,
-      "description": "Covers AI agents that autonomously conduct research, analyze data, and generate insights."
+      "count": 133,
+      "description": "Covers AI agents actively performing research tasks, independently or with human guidance, across various domains."
     },
     {
       "name": "AI coding assistants",
-      "count": 74,
-      "description": "Focuses on AI tools that help developers write, debug, and refactor code."
-    },
-    {
-      "name": "AI research tools",
-      "count": 70,
-      "description": "Encompasses a broad category of AI-powered tools used to gather, analyze, and synthesize research information."
-    },
-    {
-      "name": "AI summarization",
-      "count": 33,
-      "description": "Articles discussing AI's ability to condense large amounts of text or data into concise summaries."
-    },
-    {
-      "name": "AI chatbot research",
-      "count": 51,
-      "description": "Research and studies focused on the capabilities, limitations, and user interactions with AI chatbots."
-    },
-    {
-      "name": "AI design research",
-      "count": 19,
-      "description": "Explores how AI is used in the design process for user interfaces, products, and experiences."
-    },
-    {
-      "name": "AI workforce impact",
-      "count": 45,
-      "description": "Examines the effects of AI on jobs, hiring, and the skills required in the modern workforce."
-    },
-    {
-      "name": "AI usability testing",
-      "count": 18,
-      "description": "Covers the use of AI in testing the usability and user experience of digital products and services."
+      "count": 68,
+      "description": "Focuses on AI tools that help developers write, debug, and review code."
     },
     {
       "name": "AI research tools comparison",
-      "count": 22,
-      "description": "Articles comparing and evaluating different AI tools available for research and analysis."
+      "count": 60,
+      "description": "Articles that compare different AI tools for research purposes, evaluating their features, pricing, and effectiveness."
     },
     {
-      "name": "AI for product management",
-      "count": 21,
-      "description": "Focuses on AI applications that assist product managers in decision-making, strategy, and development."
+      "name": "AI summarization",
+      "count": 46,
+      "description": "Encompasses AI's ability to condense large amounts of text or data into concise summaries for easier understanding."
+    },
+    {
+      "name": "AI usability testing",
+      "count": 45,
+      "description": "Articles discussing the application of AI in testing the usability of products and systems, and evaluating AI's own usability."
+    },
+    {
+      "name": "AI chatbot research",
+      "count": 44,
+      "description": "Focuses on studies and discussions about the behavior, safety, and impact of AI chatbots."
+    },
+    {
+      "name": "AI survey tools",
+      "count": 41,
+      "description": "Covers the use of AI in creating, distributing, and analyzing surveys, as well as AI-powered market research surveys."
+    },
+    {
+      "name": "AI product research",
+      "count": 39,
+      "description": "Articles detailing AI's role in researching and developing new products, including market analysis and automation in product development."
+    },
+    {
+      "name": "AI customer insights",
+      "count": 38,
+      "description": "Focuses on how AI is used to gather, analyze, and act upon customer data to understand behavior and preferences."
+    },
+    {
+      "name": "AI design research",
+      "count": 29,
+      "description": "Explores how AI is applied to the design process, from generating ideas to refining user interfaces and experiences."
     }
   ],
   "note": "Themes identified by analyzing articles from curated sources, Google News, HackerNews, and DEV.to this month."
