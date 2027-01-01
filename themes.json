@@ -3,54 +3,49 @@
   "updated": "2027-01-01",
   "themes": [
     {
-      "name": "AI coding assistants",
-      "count": 3,
-      "description": "Articles discussing AI's role in generating, reviewing, or optimizing code, including impact on code quality and performance."
-    },
-    {
       "name": "Agentic AI in research",
-      "count": 2,
-      "description": "Focuses on AI agents that perform tasks, interact, or make decisions autonomously within research or user interaction scenarios."
+      "count": 13,
+      "description": "Articles focusing on AI agents performing research tasks, interacting with systems, or acting autonomously in research contexts."
     },
     {
-      "name": "AI tool evaluation",
-      "count": 2,
-      "description": "Articles that assess or compare the performance and effectiveness of specific AI models or tools, often through user studies or empirical testing."
+      "name": "AI coding assistants",
+      "count": 9,
+      "description": "Content about AI tools that assist developers with writing, debugging, and managing code."
     },
     {
-      "name": "AI research tools",
-      "count": 2,
-      "description": "Examines how AI capabilities are being integrated into tools and platforms specifically designed for user research, data analysis, or user simulation."
+      "name": "LLM model evaluation",
+      "count": 9,
+      "description": "Articles that measure, test, or compare the performance and accuracy of large language models."
+    },
+    {
+      "name": "AI summarization insights",
+      "count": 4,
+      "description": "Focuses on AI's ability to condense large amounts of text into actionable insights."
+    },
+    {
+      "name": "AI for design & research",
+      "count": 4,
+      "description": "Articles discussing AI's application in the design process and for generating research artifacts."
     },
     {
       "name": "AI testing automation",
       "count": 2,
-      "description": "Covers AI applications in automating testing processes, including model compilation and configuration of AI-driven platforms."
+      "description": "Content related to AI's role in automating various forms of software and system testing."
     },
     {
-      "name": "Conversational AI in research",
+      "name": "AI research tools broad",
       "count": 1,
-      "description": "Explores the use of conversational AI models for research purposes, including their limitations and specific interaction patterns."
+      "description": "Articles covering a wide range of AI tools used across different research disciplines."
     },
     {
-      "name": "AI memory and evidence",
+      "name": "AI UX tools",
       "count": 1,
-      "description": "Discusses the importance of AI memory in preserving empirical evidence rather than just final conclusions in research contexts."
+      "description": "Discussions about artificial intelligence applications specifically designed to enhance user experience research and design."
     },
     {
-      "name": "Prompt engineering techniques",
+      "name": "AI design research",
       "count": 1,
-      "description": "Focuses on specific methods for crafting prompts to influence AI model output, such as anti-length prompts or padding answers."
-    },
-    {
-      "name": "AI agent infrastructure",
-      "count": 1,
-      "description": "Covers the underlying systems and frameworks that support the deployment and operation of AI agents."
-    },
-    {
-      "name": "LLM performance optimization",
-      "count": 1,
-      "description": "Articles detailing methods to improve the speed, cost-efficiency, and caching of large language models."
+      "description": "Articles detailing how AI is being used to support and advance the field of design research."
     }
   ],
   "note": "Themes identified by analyzing articles from curated sources, Google News, HackerNews, and DEV.to this month."
