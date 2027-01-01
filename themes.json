@@ -1,56 +1,56 @@
 {
-  "month": "2026-12",
-  "updated": "2026-12-31",
+  "month": "2027-01",
+  "updated": "2027-01-01",
   "themes": [
     {
-      "name": "Agentic AI in research",
-      "count": 133,
-      "description": "Covers AI agents actively performing research tasks, independently or with human guidance, across various domains."
-    },
-    {
       "name": "AI coding assistants",
-      "count": 68,
-      "description": "Focuses on AI tools that help developers write, debug, and review code."
+      "count": 3,
+      "description": "Articles discussing AI's role in generating, reviewing, or optimizing code, including impact on code quality and performance."
     },
     {
-      "name": "AI research tools comparison",
-      "count": 60,
-      "description": "Articles that compare different AI tools for research purposes, evaluating their features, pricing, and effectiveness."
+      "name": "Agentic AI in research",
+      "count": 2,
+      "description": "Focuses on AI agents that perform tasks, interact, or make decisions autonomously within research or user interaction scenarios."
     },
     {
-      "name": "AI summarization",
-      "count": 46,
-      "description": "Encompasses AI's ability to condense large amounts of text or data into concise summaries for easier understanding."
+      "name": "AI tool evaluation",
+      "count": 2,
+      "description": "Articles that assess or compare the performance and effectiveness of specific AI models or tools, often through user studies or empirical testing."
     },
     {
-      "name": "AI usability testing",
-      "count": 45,
-      "description": "Articles discussing the application of AI in testing the usability of products and systems, and evaluating AI's own usability."
+      "name": "AI research tools",
+      "count": 2,
+      "description": "Examines how AI capabilities are being integrated into tools and platforms specifically designed for user research, data analysis, or user simulation."
     },
     {
-      "name": "AI chatbot research",
-      "count": 44,
-      "description": "Focuses on studies and discussions about the behavior, safety, and impact of AI chatbots."
+      "name": "AI testing automation",
+      "count": 2,
+      "description": "Covers AI applications in automating testing processes, including model compilation and configuration of AI-driven platforms."
     },
     {
-      "name": "AI survey tools",
-      "count": 41,
-      "description": "Covers the use of AI in creating, distributing, and analyzing surveys, as well as AI-powered market research surveys."
+      "name": "Conversational AI in research",
+      "count": 1,
+      "description": "Explores the use of conversational AI models for research purposes, including their limitations and specific interaction patterns."
     },
     {
-      "name": "AI product research",
-      "count": 39,
-      "description": "Articles detailing AI's role in researching and developing new products, including market analysis and automation in product development."
+      "name": "AI memory and evidence",
+      "count": 1,
+      "description": "Discusses the importance of AI memory in preserving empirical evidence rather than just final conclusions in research contexts."
     },
     {
-      "name": "AI customer insights",
-      "count": 38,
-      "description": "Focuses on how AI is used to gather, analyze, and act upon customer data to understand behavior and preferences."
+      "name": "Prompt engineering techniques",
+      "count": 1,
+      "description": "Focuses on specific methods for crafting prompts to influence AI model output, such as anti-length prompts or padding answers."
     },
     {
-      "name": "AI design research",
-      "count": 29,
-      "description": "Explores how AI is applied to the design process, from generating ideas to refining user interfaces and experiences."
+      "name": "AI agent infrastructure",
+      "count": 1,
+      "description": "Covers the underlying systems and frameworks that support the deployment and operation of AI agents."
+    },
+    {
+      "name": "LLM performance optimization",
+      "count": 1,
+      "description": "Articles detailing methods to improve the speed, cost-efficiency, and caching of large language models."
     }
   ],
   "note": "Themes identified by analyzing articles from curated sources, Google News, HackerNews, and DEV.to this month."
