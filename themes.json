@@ -1,51 +1,56 @@
 {
   "month": "2027-01",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "themes": [
     {
-      "name": "Agentic AI in research",
-      "count": 13,
-      "description": "Articles focusing on AI agents performing research tasks, interacting with systems, or acting autonomously in research contexts."
-    },
-    {
       "name": "AI coding assistants",
-      "count": 9,
-      "description": "Content about AI tools that assist developers with writing, debugging, and managing code."
+      "count": 20,
+      "description": "Articles focusing on AI tools that help developers write, debug, and refactor code."
     },
     {
-      "name": "LLM model evaluation",
-      "count": 9,
-      "description": "Articles that measure, test, or compare the performance and accuracy of large language models."
+      "name": "Agentic AI in research",
+      "count": 15,
+      "description": "Content discussing AI agents that can perform tasks autonomously in research or product development workflows."
     },
     {
-      "name": "AI summarization insights",
-      "count": 4,
-      "description": "Focuses on AI's ability to condense large amounts of text into actionable insights."
+      "name": "AI tool evaluation",
+      "count": 13,
+      "description": "Articles that benchmark, test, or critically assess the performance and reliability of AI tools and models."
+    },
+    {
+      "name": "LLM simulator vs. real users",
+      "count": 2,
+      "description": "Research comparing the effectiveness and outcomes of using LLM-based simulators versus actual human users for testing."
+    },
+    {
+      "name": "AI summarization",
+      "count": 2,
+      "description": "Content on using AI to condense large amounts of text or data into concise summaries."
     },
     {
       "name": "AI for design & research",
-      "count": 4,
-      "description": "Articles discussing AI's application in the design process and for generating research artifacts."
-    },
-    {
-      "name": "AI testing automation",
       "count": 2,
-      "description": "Content related to AI's role in automating various forms of software and system testing."
+      "description": "Articles exploring how AI is applied to various aspects of the design and research process."
     },
     {
-      "name": "AI research tools broad",
+      "name": "Synthetic users",
       "count": 1,
-      "description": "Articles covering a wide range of AI tools used across different research disciplines."
+      "description": "Discussions about creating AI-generated user simulations for testing and research purposes."
     },
     {
-      "name": "AI UX tools",
+      "name": "AI-powered data analysis",
       "count": 1,
-      "description": "Discussions about artificial intelligence applications specifically designed to enhance user experience research and design."
+      "description": "Content detailing the use of AI for analyzing research data and extracting insights."
     },
     {
-      "name": "AI design research",
+      "name": "AI content generation",
       "count": 1,
-      "description": "Articles detailing how AI is being used to support and advance the field of design research."
+      "description": "Articles about using AI to create various forms of content, from marketing copy to technical documentation."
+    },
+    {
+      "name": "AI ethics in research",
+      "count": 1,
+      "description": "Discussions around the ethical considerations and implications of using AI in research contexts."
     }
   ],
   "note": "Themes identified by analyzing articles from curated sources, Google News, HackerNews, and DEV.to this month."
